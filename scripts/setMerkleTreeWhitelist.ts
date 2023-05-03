@@ -15,7 +15,6 @@ async function main() {
     libraries: {EstforLibrary: ESTFOR_LIBRARY_ADDRESS},
   });
   const playerNFT = await PlayerNFT.attach(PLAYER_NFT_ADDRESS);
-  await playerNFT.deployed();
 
   // Calculate the merkle root
   const treeWhitelist = new MerkleTreeWhitelist(whitelistedSnapshot);
