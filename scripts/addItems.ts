@@ -10,10 +10,9 @@ async function main() {
   const network = await ethers.provider.getNetwork();
   console.log(`ChainId: ${network.chainId}`);
 
-  // Create NFT contract which contains all items
   const ItemNFT = await ethers.getContractFactory("ItemNFT", {libraries: {ItemNFTLibrary: ITEM_NFT_LIBRARY_ADDRESS}});
   const itemNFT = ItemNFT.attach(ITEM_NFT_ADDRESS);
-  const items = allItems.filter((item) => item.tokenId === EstforConstants.CLAN_BOOST);
+  const items = allItems.filter((item) => item.tokenId === EstforConstants.CLAN_BOOSTER);
 
   if (items.length !== 1) {
     console.log("Cannot find all items");
