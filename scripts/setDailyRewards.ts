@@ -5,7 +5,7 @@ import {setDailyAndWeeklyRewards} from "./utils";
 
 async function main() {
   const [owner] = await ethers.getSigners();
-  console.log(`Add daily rewards using account: ${owner.address}`);
+  console.log(`Set daily rewards using account: ${owner.address}`);
 
   const network = await ethers.provider.getNetwork();
   console.log(`ChainId: ${network.chainId}`);
