@@ -140971,7 +140971,7 @@
             "label": "users",
             "offset": 0,
             "slot": "201",
-            "type": "t_mapping(t_address,t_struct(User)7561_storage)",
+            "type": "t_mapping(t_address,t_struct(User)35862_storage)",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:74"
           },
@@ -140979,7 +140979,7 @@
             "label": "adminAccess",
             "offset": 0,
             "slot": "202",
-            "type": "t_contract(AdminAccess)5347",
+            "type": "t_contract(AdminAccess)10785",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:75"
           },
@@ -140987,7 +140987,7 @@
             "label": "itemNFT",
             "offset": 0,
             "slot": "203",
-            "type": "t_contract(ItemNFT)7314",
+            "type": "t_contract(ItemNFT)19606",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:76"
           },
@@ -140995,7 +140995,7 @@
             "label": "playerNFT",
             "offset": 0,
             "slot": "204",
-            "type": "t_contract(IERC1155)4869",
+            "type": "t_contract(IERC1155)6888",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:77"
           },
@@ -141011,7 +141011,7 @@
             "label": "playerPromotionsCompleted",
             "offset": 0,
             "slot": "205",
-            "type": "t_mapping(t_uint256,t_struct(BitMap)4967_storage)",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)10405_storage)",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:79"
           },
@@ -141019,7 +141019,7 @@
             "label": "activePromotions",
             "offset": 0,
             "slot": "206",
-            "type": "t_mapping(t_enum(Promotion)7594,t_struct(PromotionInfo)7581_storage)",
+            "type": "t_mapping(t_enum(Promotion)35895,t_struct(PromotionInfo)35882_storage)",
             "contract": "Promotions",
             "src": "contracts\\Promotions.sol:80"
           }
@@ -141053,19 +141053,19 @@
             "label": "bytes8",
             "numberOfBytes": "8"
           },
-          "t_contract(AdminAccess)5347": {
+          "t_contract(AdminAccess)10785": {
             "label": "contract AdminAccess",
             "numberOfBytes": "20"
           },
-          "t_contract(IERC1155)4869": {
+          "t_contract(IERC1155)6888": {
             "label": "contract IERC1155",
             "numberOfBytes": "20"
           },
-          "t_contract(ItemNFT)7314": {
+          "t_contract(ItemNFT)19606": {
             "label": "contract ItemNFT",
             "numberOfBytes": "20"
           },
-          "t_enum(Promotion)7594": {
+          "t_enum(Promotion)35895": {
             "label": "enum Promotions.Promotion",
             "members": [
               "NONE",
@@ -141083,15 +141083,15 @@
             ],
             "numberOfBytes": "1"
           },
-          "t_mapping(t_address,t_struct(User)7561_storage)": {
+          "t_mapping(t_address,t_struct(User)35862_storage)": {
             "label": "mapping(address => struct Promotions.User)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_enum(Promotion)7594,t_struct(PromotionInfo)7581_storage)": {
+          "t_mapping(t_enum(Promotion)35895,t_struct(PromotionInfo)35882_storage)": {
             "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(BitMap)4967_storage)": {
+          "t_mapping(t_uint256,t_struct(BitMap)10405_storage)": {
             "label": "mapping(uint256 => struct BitMaps.BitMap)",
             "numberOfBytes": "32"
           },
@@ -141099,7 +141099,7 @@
             "label": "mapping(uint256 => uint256)",
             "numberOfBytes": "32"
           },
-          "t_struct(BitMap)4967_storage": {
+          "t_struct(BitMap)10405_storage": {
             "label": "struct BitMaps.BitMap",
             "members": [
               {
@@ -141111,12 +141111,12 @@
             ],
             "numberOfBytes": "32"
           },
-          "t_struct(PromotionInfo)7581_storage": {
+          "t_struct(PromotionInfo)35882_storage": {
             "label": "struct Promotions.PromotionInfo",
             "members": [
               {
                 "label": "promotion",
-                "type": "t_enum(Promotion)7594",
+                "type": "t_enum(Promotion)35895",
                 "offset": 0,
                 "slot": "0"
               },
@@ -141165,7 +141165,7 @@
             ],
             "numberOfBytes": "96"
           },
-          "t_struct(User)7561_storage": {
+          "t_struct(User)35862_storage": {
             "label": "struct Promotions.User",
             "members": [
               {
@@ -148628,6 +148628,3526 @@
           "t_uint32": {
             "label": "uint32",
             "numberOfBytes": "4"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "309a2c871ac2c262a3583b28291ee3b88966fd0ae7ceb462ccfa99a82fdf6f76": {
+      "address": "0x2c252a2C25dedcFCbB8f7DE16D5AafC9db2996E5",
+      "txHash": "0x06f2655cbc2cbca3f09c65d8d6a462d4901b4fb097177d5e8a961e41cbc96574",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "users",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_mapping(t_address,t_struct(User)7615_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:122"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(AdminAccess)5347",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:123"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ItemNFT)7314",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:124"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(IERC1155)4869",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:125"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "204",
+            "type": "t_bool",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:126"
+          },
+          {
+            "label": "singlePlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)4967_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:127"
+          },
+          {
+            "label": "activePromotions",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(Promotion)7689,t_struct(PromotionInfo)7651_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:128"
+          },
+          {
+            "label": "multidayPlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage))",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:129"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)dyn_storage": {
+            "label": "uint16[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint32)dyn_storage": {
+            "label": "uint32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint8)32_storage": {
+            "label": "uint8[32]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes8": {
+            "label": "bytes8",
+            "numberOfBytes": "8"
+          },
+          "t_contract(AdminAccess)5347": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IERC1155)4869": {
+            "label": "contract IERC1155",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)7314": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Promotion)7689": {
+            "label": "enum Promotions.Promotion",
+            "members": [
+              "NONE",
+              "STARTER",
+              "HALLOWEEN_2023",
+              "XMAS_2023",
+              "HOLIDAY3",
+              "HOLIDAY4",
+              "HOLIDAY5",
+              "HOLIDAY6",
+              "HOLIDAY7",
+              "HOLIDAY8",
+              "HOLIDAY9",
+              "HOLIDAY10"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(User)7615_storage)": {
+            "label": "mapping(address => struct Promotions.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.MultidayPlayerPromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7689,t_struct(PromotionInfo)7651_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage))": {
+            "label": "mapping(uint256 => mapping(enum Promotions.Promotion => struct Promotions.MultidayPlayerPromotionInfo))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)4967_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)4967_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(MultidayPlayerPromotionInfo)7676_storage": {
+            "label": "struct Promotions.MultidayPlayerPromotionInfo",
+            "members": [
+              {
+                "label": "daysCompleted",
+                "type": "t_array(t_uint8)32_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PromotionInfo)7651_storage": {
+            "label": "struct Promotions.PromotionInfo",
+            "members": [
+              {
+                "label": "promotion",
+                "type": "t_enum(Promotion)7689",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint40",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint40",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysHitNeededForStreakBonus",
+                "type": "t_uint8",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysClaimablePeriodStreakBonus",
+                "type": "t_uint8",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "numItemsToPick",
+                "type": "t_uint8",
+                "offset": 13,
+                "slot": "0"
+              },
+              {
+                "label": "isRandom",
+                "type": "t_bool",
+                "offset": 14,
+                "slot": "0"
+              },
+              {
+                "label": "isMultiday",
+                "type": "t_bool",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "isStreakBonusRandom",
+                "type": "t_bool",
+                "offset": 16,
+                "slot": "0"
+              },
+              {
+                "label": "numStreakBonusItemsToPick",
+                "type": "t_uint8",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "minTotalXP",
+                "type": "t_uint64",
+                "offset": 18,
+                "slot": "0"
+              },
+              {
+                "label": "streakBonusItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "streakBonusAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "itemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "amounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)7615_storage": {
+            "label": "struct Promotions.User",
+            "members": [
+              {
+                "label": "starterPromotionClaimed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "redeemCodeStarterPromotion",
+                "type": "t_bytes8",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "d6befbdac14737a57479e68a69fb057cc4d608a5f2d7f998b4bce3dcede8b0e5": {
+      "address": "0x4492e6bE248B4E003b0d9Ef09C6C5e468edD8B4f",
+      "txHash": "0x37f2407b90f1400703942f0ff8dde6f3ed83c49e991d8e953d55592f776a2b50",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "users",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_mapping(t_address,t_struct(User)7615_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:122"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(AdminAccess)5347",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:123"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ItemNFT)7314",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:124"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(IERC1155)4869",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:125"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "204",
+            "type": "t_bool",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:126"
+          },
+          {
+            "label": "singlePlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)4967_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:127"
+          },
+          {
+            "label": "activePromotions",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(Promotion)7689,t_struct(PromotionInfo)7651_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:128"
+          },
+          {
+            "label": "multidayPlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage))",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:129"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)dyn_storage": {
+            "label": "uint16[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint32)dyn_storage": {
+            "label": "uint32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint8)32_storage": {
+            "label": "uint8[32]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes8": {
+            "label": "bytes8",
+            "numberOfBytes": "8"
+          },
+          "t_contract(AdminAccess)5347": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IERC1155)4869": {
+            "label": "contract IERC1155",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)7314": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Promotion)7689": {
+            "label": "enum Promotions.Promotion",
+            "members": [
+              "NONE",
+              "STARTER",
+              "HALLOWEEN_2023",
+              "XMAS_2023",
+              "HOLIDAY3",
+              "HOLIDAY4",
+              "HOLIDAY5",
+              "HOLIDAY6",
+              "HOLIDAY7",
+              "HOLIDAY8",
+              "HOLIDAY9",
+              "HOLIDAY10"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(User)7615_storage)": {
+            "label": "mapping(address => struct Promotions.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.MultidayPlayerPromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7689,t_struct(PromotionInfo)7651_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7689,t_struct(MultidayPlayerPromotionInfo)7676_storage))": {
+            "label": "mapping(uint256 => mapping(enum Promotions.Promotion => struct Promotions.MultidayPlayerPromotionInfo))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)4967_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)4967_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(MultidayPlayerPromotionInfo)7676_storage": {
+            "label": "struct Promotions.MultidayPlayerPromotionInfo",
+            "members": [
+              {
+                "label": "daysCompleted",
+                "type": "t_array(t_uint8)32_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PromotionInfo)7651_storage": {
+            "label": "struct Promotions.PromotionInfo",
+            "members": [
+              {
+                "label": "promotion",
+                "type": "t_enum(Promotion)7689",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint40",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint40",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysHitNeededForStreakBonus",
+                "type": "t_uint8",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysClaimablePeriodStreakBonus",
+                "type": "t_uint8",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "numItemsToPick",
+                "type": "t_uint8",
+                "offset": 13,
+                "slot": "0"
+              },
+              {
+                "label": "isRandom",
+                "type": "t_bool",
+                "offset": 14,
+                "slot": "0"
+              },
+              {
+                "label": "isMultiday",
+                "type": "t_bool",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "isStreakBonusRandom",
+                "type": "t_bool",
+                "offset": 16,
+                "slot": "0"
+              },
+              {
+                "label": "numStreakBonusItemsToPick",
+                "type": "t_uint8",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "minTotalXP",
+                "type": "t_uint64",
+                "offset": 18,
+                "slot": "0"
+              },
+              {
+                "label": "streakBonusItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "streakBonusAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "itemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "amounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)7615_storage": {
+            "label": "struct Promotions.User",
+            "members": [
+              {
+                "label": "starterPromotionClaimed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "redeemCodeStarterPromotion",
+                "type": "t_bytes8",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "010292cae51351f701975559f1cdc98ea388d86d0a7572d8b908032d1d61de0d": {
+      "address": "0xf209fb4Aae03012D8Ea16B3d37eadB939019b690",
+      "txHash": "0x3f309ee16838c2bb993d0a9d0e4223c3042f16c420ac0610131db212486db0aa",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "users",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_mapping(t_address,t_struct(User)7622_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:119"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(AdminAccess)5347",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:120"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ItemNFT)7314",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:121"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(IERC1155)4869",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:122"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "204",
+            "type": "t_bool",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:123"
+          },
+          {
+            "label": "singlePlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)4967_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:124"
+          },
+          {
+            "label": "activePromotions",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(Promotion)7691,t_struct(PromotionInfo)7658_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:125"
+          },
+          {
+            "label": "multidayPlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7691,t_array(t_uint8)32_storage))",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:126"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)dyn_storage": {
+            "label": "uint16[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint32)dyn_storage": {
+            "label": "uint32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint8)32_storage": {
+            "label": "uint8[32]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes8": {
+            "label": "bytes8",
+            "numberOfBytes": "8"
+          },
+          "t_contract(AdminAccess)5347": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IERC1155)4869": {
+            "label": "contract IERC1155",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)7314": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Promotion)7691": {
+            "label": "enum Promotions.Promotion",
+            "members": [
+              "NONE",
+              "STARTER",
+              "HALLOWEEN_2023",
+              "XMAS_2023",
+              "HOLIDAY3",
+              "HOLIDAY4",
+              "HOLIDAY5",
+              "HOLIDAY6",
+              "HOLIDAY7",
+              "HOLIDAY8",
+              "HOLIDAY9",
+              "HOLIDAY10"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(User)7622_storage)": {
+            "label": "mapping(address => struct Promotions.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7691,t_array(t_uint8)32_storage)": {
+            "label": "mapping(enum Promotions.Promotion => uint8[32])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)7691,t_struct(PromotionInfo)7658_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_enum(Promotion)7691,t_array(t_uint8)32_storage))": {
+            "label": "mapping(uint256 => mapping(enum Promotions.Promotion => uint8[32]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)4967_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)4967_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PromotionInfo)7658_storage": {
+            "label": "struct Promotions.PromotionInfo",
+            "members": [
+              {
+                "label": "promotion",
+                "type": "t_enum(Promotion)7691",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint40",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint40",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysHitNeededForStreakBonus",
+                "type": "t_uint8",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysClaimablePeriodStreakBonus",
+                "type": "t_uint8",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "numItemsToPick",
+                "type": "t_uint8",
+                "offset": 13,
+                "slot": "0"
+              },
+              {
+                "label": "isRandom",
+                "type": "t_bool",
+                "offset": 14,
+                "slot": "0"
+              },
+              {
+                "label": "isMultiday",
+                "type": "t_bool",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "isStreakBonusRandom",
+                "type": "t_bool",
+                "offset": 16,
+                "slot": "0"
+              },
+              {
+                "label": "numStreakBonusItemsToPick",
+                "type": "t_uint8",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "minTotalXP",
+                "type": "t_uint64",
+                "offset": 18,
+                "slot": "0"
+              },
+              {
+                "label": "streakBonusItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "streakBonusAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "itemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "amounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              }
+            ],
+            "numberOfBytes": "160"
+          },
+          "t_struct(User)7622_storage": {
+            "label": "struct Promotions.User",
+            "members": [
+              {
+                "label": "starterPromotionClaimed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "redeemCodeStarterPromotion",
+                "type": "t_bytes8",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "5afd9ba5117005026d7a54f2f94698a7d54589642d84e71ab91b0f401d02b260": {
+      "address": "0x1d7EDD970B94e90B696E104627e531B6054F3037",
+      "txHash": "0x1a2daef476eb38cae41499df66e5edc756a2b708d60d473cf33a54e066e80832",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "world",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:72"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(IPlayers)41388",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:73"
+          },
+          {
+            "label": "randomQuestId",
+            "offset": 20,
+            "slot": "202",
+            "type": "t_uint40",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:74"
+          },
+          {
+            "label": "numTotalQuests",
+            "offset": 25,
+            "slot": "202",
+            "type": "t_uint16",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:75"
+          },
+          {
+            "label": "allFixedQuests",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_mapping(t_uint256,t_struct(Quest)41027_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:76"
+          },
+          {
+            "label": "questsCompleted",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)6170_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:77"
+          },
+          {
+            "label": "activeQuests",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuest)41076_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:78"
+          },
+          {
+            "label": "inProgressRandomQuests",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuest)41076_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:79"
+          },
+          {
+            "label": "inProgressFixedQuests",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_struct(PlayerQuest)41076_storage))",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:80"
+          },
+          {
+            "label": "minimumRequirements",
+            "offset": 0,
+            "slot": "208",
+            "type": "t_mapping(t_uint256,t_array(t_struct(MinimumRequirement)30970_storage)3_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:81"
+          },
+          {
+            "label": "questIsRandom",
+            "offset": 0,
+            "slot": "209",
+            "type": "t_struct(BitMap)6170_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:82"
+          },
+          {
+            "label": "playerInfo",
+            "offset": 0,
+            "slot": "210",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuestInfo)30973_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:83"
+          },
+          {
+            "label": "randomQuests",
+            "offset": 0,
+            "slot": "211",
+            "type": "t_array(t_struct(Quest)41027_storage)dyn_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:84"
+          },
+          {
+            "label": "previousRandomQuest",
+            "offset": 0,
+            "slot": "212",
+            "type": "t_struct(Quest)41027_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:85"
+          },
+          {
+            "label": "randomQuest",
+            "offset": 0,
+            "slot": "213",
+            "type": "t_struct(Quest)41027_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:86"
+          },
+          {
+            "label": "router",
+            "offset": 0,
+            "slot": "214",
+            "type": "t_contract(IRouterV2)41808",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:87"
+          },
+          {
+            "label": "buyPath1",
+            "offset": 0,
+            "slot": "215",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:88"
+          },
+          {
+            "label": "buyPath2",
+            "offset": 0,
+            "slot": "216",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:89"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_struct(MinimumRequirement)30970_storage)3_storage": {
+            "label": "struct Quests.MinimumRequirement[3]",
+            "numberOfBytes": "96"
+          },
+          "t_array(t_struct(Quest)41027_storage)dyn_storage": {
+            "label": "struct Quest[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes1": {
+            "label": "bytes1",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IPlayers)41388": {
+            "label": "contract IPlayers",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IRouterV2)41808": {
+            "label": "contract IRouterV2",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Skill)40261": {
+            "label": "enum Skill",
+            "members": [
+              "NONE",
+              "COMBAT",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "DEFENCE",
+              "HEALTH",
+              "RESERVED_COMBAT",
+              "MINING",
+              "WOODCUTTING",
+              "FISHING",
+              "SMITHING",
+              "THIEVING",
+              "CRAFTING",
+              "COOKING",
+              "FIREMAKING",
+              "AGILITY",
+              "ALCHEMY",
+              "FLETCHING",
+              "FORGING",
+              "RESERVED2",
+              "RESERVED3",
+              "RESERVED4",
+              "RESERVED5",
+              "RESERVED6",
+              "RESERVED7",
+              "RESERVED8",
+              "RESERVED9",
+              "RESERVED10",
+              "RESERVED11",
+              "RESERVED12",
+              "RESERVED13",
+              "RESERVED14",
+              "RESERVED15",
+              "RESERVED16",
+              "RESERVED17",
+              "RESERVED18",
+              "RESERVED19",
+              "RESERVED20",
+              "TRAVELING"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_uint256,t_array(t_struct(MinimumRequirement)30970_storage)3_storage)": {
+            "label": "mapping(uint256 => struct Quests.MinimumRequirement[3])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_struct(PlayerQuest)41076_storage))": {
+            "label": "mapping(uint256 => mapping(uint256 => struct PlayerQuest))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)6170_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerQuest)41076_storage)": {
+            "label": "mapping(uint256 => struct PlayerQuest)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerQuestInfo)30973_storage)": {
+            "label": "mapping(uint256 => struct Quests.PlayerQuestInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Quest)41027_storage)": {
+            "label": "mapping(uint256 => struct Quest)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)6170_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(MinimumRequirement)30970_storage": {
+            "label": "struct Quests.MinimumRequirement",
+            "members": [
+              {
+                "label": "skill",
+                "type": "t_enum(Skill)40261",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "xp",
+                "type": "t_uint64",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerQuest)41076_storage": {
+            "label": "struct PlayerQuest",
+            "members": [
+              {
+                "label": "questId",
+                "type": "t_uint32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "actionCompletedNum1",
+                "type": "t_uint16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "actionCompletedNum2",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceCompletedNum",
+                "type": "t_uint16",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "burnCompletedAmount",
+                "type": "t_uint16",
+                "offset": 10,
+                "slot": "0"
+              },
+              {
+                "label": "isFixed",
+                "type": "t_bool",
+                "offset": 12,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerQuestInfo)30973_storage": {
+            "label": "struct Quests.PlayerQuestInfo",
+            "members": [
+              {
+                "label": "numFixedQuestsCompleted",
+                "type": "t_uint32",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(Quest)41027_storage": {
+            "label": "struct Quest",
+            "members": [
+              {
+                "label": "dependentQuestId",
+                "type": "t_uint16",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "actionId1",
+                "type": "t_uint16",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "actionNum1",
+                "type": "t_uint16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "actionId2",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "actionNum2",
+                "type": "t_uint16",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceId",
+                "type": "t_uint16",
+                "offset": 10,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceNum",
+                "type": "t_uint16",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "skillReward",
+                "type": "t_enum(Skill)40261",
+                "offset": 14,
+                "slot": "0"
+              },
+              {
+                "label": "skillXPGained",
+                "type": "t_uint16",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "rewardItemTokenId1",
+                "type": "t_uint16",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "rewardAmount1",
+                "type": "t_uint16",
+                "offset": 19,
+                "slot": "0"
+              },
+              {
+                "label": "rewardItemTokenId2",
+                "type": "t_uint16",
+                "offset": 21,
+                "slot": "0"
+              },
+              {
+                "label": "rewardAmount2",
+                "type": "t_uint16",
+                "offset": 23,
+                "slot": "0"
+              },
+              {
+                "label": "burnItemTokenId",
+                "type": "t_uint16",
+                "offset": 25,
+                "slot": "0"
+              },
+              {
+                "label": "burnAmount",
+                "type": "t_uint16",
+                "offset": 27,
+                "slot": "0"
+              },
+              {
+                "label": "reserved",
+                "type": "t_uint16",
+                "offset": 29,
+                "slot": "0"
+              },
+              {
+                "label": "packedData",
+                "type": "t_bytes1",
+                "offset": 31,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "37253251e007f229734b91fa5daf7b43792a19f063340d20326dafa79ab09955": {
+      "address": "0x379E134D71FC4b3B42C5e4F2Ac9507584D6D209c",
+      "txHash": "0xca3b62a40a5bd582d50ea3dbbed9dbeeab87cdc6264e552258f7e751cb93cfac",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "world",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:72"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(IPlayers)39604",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:73"
+          },
+          {
+            "label": "randomQuestId",
+            "offset": 20,
+            "slot": "202",
+            "type": "t_uint40",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:74"
+          },
+          {
+            "label": "numTotalQuests",
+            "offset": 25,
+            "slot": "202",
+            "type": "t_uint16",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:75"
+          },
+          {
+            "label": "allFixedQuests",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_mapping(t_uint256,t_struct(Quest)39243_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:76"
+          },
+          {
+            "label": "questsCompleted",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)6170_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:77"
+          },
+          {
+            "label": "activeQuests",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuest)39292_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:78"
+          },
+          {
+            "label": "inProgressRandomQuests",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuest)39292_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:79"
+          },
+          {
+            "label": "inProgressFixedQuests",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_uint256,t_struct(PlayerQuest)39292_storage))",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:80"
+          },
+          {
+            "label": "minimumRequirements",
+            "offset": 0,
+            "slot": "208",
+            "type": "t_mapping(t_uint256,t_array(t_struct(MinimumRequirement)29186_storage)3_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:81"
+          },
+          {
+            "label": "questIsRandom",
+            "offset": 0,
+            "slot": "209",
+            "type": "t_struct(BitMap)6170_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:82"
+          },
+          {
+            "label": "playerInfo",
+            "offset": 0,
+            "slot": "210",
+            "type": "t_mapping(t_uint256,t_struct(PlayerQuestInfo)29189_storage)",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:83"
+          },
+          {
+            "label": "randomQuests",
+            "offset": 0,
+            "slot": "211",
+            "type": "t_array(t_struct(Quest)39243_storage)dyn_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:84"
+          },
+          {
+            "label": "previousRandomQuest",
+            "offset": 0,
+            "slot": "212",
+            "type": "t_struct(Quest)39243_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:85"
+          },
+          {
+            "label": "randomQuest",
+            "offset": 0,
+            "slot": "213",
+            "type": "t_struct(Quest)39243_storage",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:86"
+          },
+          {
+            "label": "router",
+            "offset": 0,
+            "slot": "214",
+            "type": "t_contract(IRouterV2)40024",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:87"
+          },
+          {
+            "label": "buyPath1",
+            "offset": 0,
+            "slot": "215",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:88"
+          },
+          {
+            "label": "buyPath2",
+            "offset": 0,
+            "slot": "216",
+            "type": "t_address",
+            "contract": "Quests",
+            "src": "contracts\\Quests.sol:89"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_struct(MinimumRequirement)29186_storage)3_storage": {
+            "label": "struct Quests.MinimumRequirement[3]",
+            "numberOfBytes": "96"
+          },
+          "t_array(t_struct(Quest)39243_storage)dyn_storage": {
+            "label": "struct Quest[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes1": {
+            "label": "bytes1",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IPlayers)39604": {
+            "label": "contract IPlayers",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IRouterV2)40024": {
+            "label": "contract IRouterV2",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Skill)38477": {
+            "label": "enum Skill",
+            "members": [
+              "NONE",
+              "COMBAT",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "DEFENCE",
+              "HEALTH",
+              "RESERVED_COMBAT",
+              "MINING",
+              "WOODCUTTING",
+              "FISHING",
+              "SMITHING",
+              "THIEVING",
+              "CRAFTING",
+              "COOKING",
+              "FIREMAKING",
+              "AGILITY",
+              "ALCHEMY",
+              "FLETCHING",
+              "FORGING",
+              "RESERVED2",
+              "RESERVED3",
+              "RESERVED4",
+              "RESERVED5",
+              "RESERVED6",
+              "RESERVED7",
+              "RESERVED8",
+              "RESERVED9",
+              "RESERVED10",
+              "RESERVED11",
+              "RESERVED12",
+              "RESERVED13",
+              "RESERVED14",
+              "RESERVED15",
+              "RESERVED16",
+              "RESERVED17",
+              "RESERVED18",
+              "RESERVED19",
+              "RESERVED20",
+              "TRAVELING"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_uint256,t_array(t_struct(MinimumRequirement)29186_storage)3_storage)": {
+            "label": "mapping(uint256 => struct Quests.MinimumRequirement[3])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_uint256,t_struct(PlayerQuest)39292_storage))": {
+            "label": "mapping(uint256 => mapping(uint256 => struct PlayerQuest))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)6170_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerQuest)39292_storage)": {
+            "label": "mapping(uint256 => struct PlayerQuest)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerQuestInfo)29189_storage)": {
+            "label": "mapping(uint256 => struct Quests.PlayerQuestInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Quest)39243_storage)": {
+            "label": "mapping(uint256 => struct Quest)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)6170_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(MinimumRequirement)29186_storage": {
+            "label": "struct Quests.MinimumRequirement",
+            "members": [
+              {
+                "label": "skill",
+                "type": "t_enum(Skill)38477",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "xp",
+                "type": "t_uint64",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerQuest)39292_storage": {
+            "label": "struct PlayerQuest",
+            "members": [
+              {
+                "label": "questId",
+                "type": "t_uint32",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "actionCompletedNum1",
+                "type": "t_uint16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "actionCompletedNum2",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceCompletedNum",
+                "type": "t_uint16",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "burnCompletedAmount",
+                "type": "t_uint16",
+                "offset": 10,
+                "slot": "0"
+              },
+              {
+                "label": "isFixed",
+                "type": "t_bool",
+                "offset": 12,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerQuestInfo)29189_storage": {
+            "label": "struct Quests.PlayerQuestInfo",
+            "members": [
+              {
+                "label": "numFixedQuestsCompleted",
+                "type": "t_uint32",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(Quest)39243_storage": {
+            "label": "struct Quest",
+            "members": [
+              {
+                "label": "dependentQuestId",
+                "type": "t_uint16",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "actionId1",
+                "type": "t_uint16",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "actionNum1",
+                "type": "t_uint16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "actionId2",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "actionNum2",
+                "type": "t_uint16",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceId",
+                "type": "t_uint16",
+                "offset": 10,
+                "slot": "0"
+              },
+              {
+                "label": "actionChoiceNum",
+                "type": "t_uint16",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "skillReward",
+                "type": "t_enum(Skill)38477",
+                "offset": 14,
+                "slot": "0"
+              },
+              {
+                "label": "skillXPGained",
+                "type": "t_uint16",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "rewardItemTokenId1",
+                "type": "t_uint16",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "rewardAmount1",
+                "type": "t_uint16",
+                "offset": 19,
+                "slot": "0"
+              },
+              {
+                "label": "rewardItemTokenId2",
+                "type": "t_uint16",
+                "offset": 21,
+                "slot": "0"
+              },
+              {
+                "label": "rewardAmount2",
+                "type": "t_uint16",
+                "offset": 23,
+                "slot": "0"
+              },
+              {
+                "label": "burnItemTokenId",
+                "type": "t_uint16",
+                "offset": 25,
+                "slot": "0"
+              },
+              {
+                "label": "burnAmount",
+                "type": "t_uint16",
+                "offset": 27,
+                "slot": "0"
+              },
+              {
+                "label": "reserved",
+                "type": "t_uint16",
+                "offset": 29,
+                "slot": "0"
+              },
+              {
+                "label": "packedData",
+                "type": "t_bytes1",
+                "offset": 31,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "eee2990bf59561a2708d9f1ded47831a0ba01d1b6fc0694f9b1f494b31aeb09c": {
+      "address": "0x508AEA1fd48C2Be81A09721870B6dCDFd36C0fCf",
+      "txHash": "0xdd38846728360d4b470f5e48a55f292fe69b7eba71f11650094dd35c40781a61",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\introspection\\ERC165Upgradeable.sol:40"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:43"
+          },
+          {
+            "label": "_operatorApprovals",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:46"
+          },
+          {
+            "label": "_uri",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_string_storage",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:49"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_array(t_uint256)47_storage",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:549"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "251",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "252",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "nextPlayerId",
+            "offset": 0,
+            "slot": "301",
+            "type": "t_uint256",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:83"
+          },
+          {
+            "label": "avatars",
+            "offset": 0,
+            "slot": "302",
+            "type": "t_mapping(t_uint256,t_struct(AvatarInfo)38878_storage)",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:85"
+          },
+          {
+            "label": "imageBaseUri",
+            "offset": 0,
+            "slot": "303",
+            "type": "t_string_storage",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:86"
+          },
+          {
+            "label": "playerInfos",
+            "offset": 0,
+            "slot": "304",
+            "type": "t_mapping(t_uint256,t_struct(PlayerInfo)13160_storage)",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:87"
+          },
+          {
+            "label": "names",
+            "offset": 0,
+            "slot": "305",
+            "type": "t_mapping(t_uint256,t_string_storage)",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:88"
+          },
+          {
+            "label": "lowercaseNames",
+            "offset": 0,
+            "slot": "306",
+            "type": "t_mapping(t_string_memory_ptr,t_bool)",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:89"
+          },
+          {
+            "label": "brush",
+            "offset": 0,
+            "slot": "307",
+            "type": "t_contract(IBrushToken)39360",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:91"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "308",
+            "type": "t_contract(IPlayers)39513",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:92"
+          },
+          {
+            "label": "pool",
+            "offset": 0,
+            "slot": "309",
+            "type": "t_address",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:93"
+          },
+          {
+            "label": "royaltyReceiver",
+            "offset": 0,
+            "slot": "310",
+            "type": "t_address",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:95"
+          },
+          {
+            "label": "royaltyFee",
+            "offset": 20,
+            "slot": "310",
+            "type": "t_uint8",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:96"
+          },
+          {
+            "label": "editNameCost",
+            "offset": 21,
+            "slot": "310",
+            "type": "t_uint72",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:97"
+          },
+          {
+            "label": "isBeta",
+            "offset": 30,
+            "slot": "310",
+            "type": "t_bool",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:98"
+          },
+          {
+            "label": "dev",
+            "offset": 0,
+            "slot": "311",
+            "type": "t_address",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:100"
+          },
+          {
+            "label": "upgradePlayerCost",
+            "offset": 20,
+            "slot": "311",
+            "type": "t_uint80",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:101"
+          },
+          {
+            "label": "merkleRoot",
+            "offset": 0,
+            "slot": "312",
+            "type": "t_bytes32",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:103"
+          },
+          {
+            "label": "numMintedFromWhitelist",
+            "offset": 0,
+            "slot": "313",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:104"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "314",
+            "type": "t_contract(AdminAccess)6550",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:105"
+          },
+          {
+            "label": "numBurned",
+            "offset": 20,
+            "slot": "314",
+            "type": "t_uint32",
+            "contract": "PlayerNFT",
+            "src": "contracts\\PlayerNFT.sol:106"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_enum(Skill)38386)2_storage": {
+            "label": "enum Skill[2]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)47_storage": {
+            "label": "uint256[47]",
+            "numberOfBytes": "1504"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(AdminAccess)6550": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IBrushToken)39360": {
+            "label": "contract IBrushToken",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IPlayers)39513": {
+            "label": "contract IPlayers",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Skill)38386": {
+            "label": "enum Skill",
+            "members": [
+              "NONE",
+              "COMBAT",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "DEFENCE",
+              "HEALTH",
+              "RESERVED_COMBAT",
+              "MINING",
+              "WOODCUTTING",
+              "FISHING",
+              "SMITHING",
+              "THIEVING",
+              "CRAFTING",
+              "COOKING",
+              "FIREMAKING",
+              "AGILITY",
+              "ALCHEMY",
+              "FLETCHING",
+              "FORGING",
+              "RESERVED2",
+              "RESERVED3",
+              "RESERVED4",
+              "RESERVED5",
+              "RESERVED6",
+              "RESERVED7",
+              "RESERVED8",
+              "RESERVED9",
+              "RESERVED10",
+              "RESERVED11",
+              "RESERVED12",
+              "RESERVED13",
+              "RESERVED14",
+              "RESERVED15",
+              "RESERVED16",
+              "RESERVED17",
+              "RESERVED18",
+              "RESERVED19",
+              "RESERVED20",
+              "TRAVELING"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_string_memory_ptr,t_bool)": {
+            "label": "mapping(string => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_string_storage)": {
+            "label": "mapping(uint256 => string)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(AvatarInfo)38878_storage)": {
+            "label": "mapping(uint256 => struct AvatarInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerInfo)13160_storage)": {
+            "label": "mapping(uint256 => struct PlayerNFT.PlayerInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_string_memory_ptr": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(AvatarInfo)38878_storage": {
+            "label": "struct AvatarInfo",
+            "members": [
+              {
+                "label": "name",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "description",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "imageURI",
+                "type": "t_string_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "startSkills",
+                "type": "t_array(t_enum(Skill)38386)2_storage",
+                "offset": 0,
+                "slot": "3"
+              }
+            ],
+            "numberOfBytes": "128"
+          },
+          "t_struct(PlayerInfo)13160_storage": {
+            "label": "struct PlayerNFT.PlayerInfo",
+            "members": [
+              {
+                "label": "avatarId",
+                "type": "t_uint24",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "originalAvatarId",
+                "type": "t_uint24",
+                "offset": 3,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint72": {
+            "label": "uint72",
+            "numberOfBytes": "9"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          },
+          "t_uint80": {
+            "label": "uint80",
+            "numberOfBytes": "10"
+          }
+        }
+      }
+    },
+    "7be9bba7f54d671360969e3027227d7db886a964a2eda370fa2a2a285eba8baa": {
+      "address": "0xE6B7806aD18E2c55D71EBb3eDe2f758C44fde9f7",
+      "txHash": "0x56361e277f264574d3849fa49e3f07e41bea22fa5bbb6deceaa766331ba19102",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "users",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_mapping(t_address,t_struct(User)11190_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:162"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(AdminAccess)6434",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:163"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ItemNFT)9328",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:164"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(PlayerNFT)11036",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:165"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "204",
+            "type": "t_bool",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:166"
+          },
+          {
+            "label": "singlePlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)6054_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:167"
+          },
+          {
+            "label": "activePromotions",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(Promotion)11339,t_struct(PromotionInfo)11306_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:168"
+          },
+          {
+            "label": "multidayPlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_enum(Promotion)11339,t_array(t_uint8)32_storage))",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:169"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)dyn_storage": {
+            "label": "uint16[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint32)dyn_storage": {
+            "label": "uint32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint8)32_storage": {
+            "label": "uint8[32]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes8": {
+            "label": "bytes8",
+            "numberOfBytes": "8"
+          },
+          "t_contract(AdminAccess)6434": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)9328": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(PlayerNFT)11036": {
+            "label": "contract PlayerNFT",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Promotion)11339": {
+            "label": "enum Promotions.Promotion",
+            "members": [
+              "NONE",
+              "STARTER",
+              "HALLOWEEN_2023",
+              "XMAS_2023",
+              "HOLIDAY3",
+              "HOLIDAY4",
+              "HOLIDAY5",
+              "HOLIDAY6",
+              "HOLIDAY7",
+              "HOLIDAY8",
+              "HOLIDAY9",
+              "HOLIDAY10"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(User)11190_storage)": {
+            "label": "mapping(address => struct Promotions.User)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)11339,t_array(t_uint8)32_storage)": {
+            "label": "mapping(enum Promotions.Promotion => uint8[32])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)11339,t_struct(PromotionInfo)11306_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_enum(Promotion)11339,t_array(t_uint8)32_storage))": {
+            "label": "mapping(uint256 => mapping(enum Promotions.Promotion => uint8[32]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)6054_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)6054_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PromotionInfo)11306_storage": {
+            "label": "struct Promotions.PromotionInfo",
+            "members": [
+              {
+                "label": "promotion",
+                "type": "t_enum(Promotion)11339",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint40",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint40",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "numDailyRandomItemsToPick",
+                "type": "t_uint8",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "minTotalXP",
+                "type": "t_uint64",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "evolvedHeroOnly",
+                "type": "t_bool",
+                "offset": 20,
+                "slot": "0"
+              },
+              {
+                "label": "brushCost",
+                "type": "t_uint24",
+                "offset": 21,
+                "slot": "0"
+              },
+              {
+                "label": "adminOnly",
+                "type": "t_bool",
+                "offset": 24,
+                "slot": "0"
+              },
+              {
+                "label": "isMultiday",
+                "type": "t_bool",
+                "offset": 25,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysHitNeededForStreakBonus",
+                "type": "t_uint8",
+                "offset": 26,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysClaimablePeriodStreakBonus",
+                "type": "t_uint8",
+                "offset": 27,
+                "slot": "0"
+              },
+              {
+                "label": "numRandomStreakBonusItemsToPick1",
+                "type": "t_uint8",
+                "offset": 28,
+                "slot": "0"
+              },
+              {
+                "label": "numRandomStreakBonusItemsToPick2",
+                "type": "t_uint8",
+                "offset": 29,
+                "slot": "0"
+              },
+              {
+                "label": "randomStreakBonusItemTokenIds1",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "randomStreakBonusAmounts1",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "randomStreakBonusItemTokenIds2",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "randomStreakBonusAmounts2",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "guaranteedStreakBonusItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "guaranteedStreakBonusAmounts",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "guaranteedItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "guaranteedAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "randomItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "randomAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "10"
+              }
+            ],
+            "numberOfBytes": "352"
+          },
+          "t_struct(User)11190_storage": {
+            "label": "struct Promotions.User",
+            "members": [
+              {
+                "label": "starterPromotionClaimed",
+                "type": "t_bool",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "redeemCodeStarterPromotion",
+                "type": "t_bytes8",
+                "offset": 1,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "2122367fa1b0ba85852a8bfe33b527169f1838b77d8bc5f523dccf12f8321078": {
+      "address": "0x5a0327800E8029D4a7407007070c21594D9c447C",
+      "txHash": "0x910fd7ac623308110a145270e0fc41da1359dd4810e5db7049787f1ff29efc39",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "users",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_mapping(t_address,t_uint256)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:170"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(AdminAccess)6434",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:171"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ItemNFT)9328",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:172"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(PlayerNFT)11036",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:173"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "204",
+            "type": "t_bool",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:174"
+          },
+          {
+            "label": "singlePlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)6054_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:175"
+          },
+          {
+            "label": "activePromotions",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(Promotion)11352,t_struct(PromotionInfo)11319_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:176"
+          },
+          {
+            "label": "multidayPlayerPromotionsCompleted",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_mapping(t_uint256,t_mapping(t_enum(Promotion)11352,t_array(t_uint8)32_storage))",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:177"
+          },
+          {
+            "label": "userPromotionsClaimed",
+            "offset": 0,
+            "slot": "208",
+            "type": "t_mapping(t_address,t_struct(BitMap)6054_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:181"
+          },
+          {
+            "label": "playerPromotionsClaimed",
+            "offset": 0,
+            "slot": "209",
+            "type": "t_mapping(t_uint256,t_struct(BitMap)6054_storage)",
+            "contract": "Promotions",
+            "src": "contracts\\Promotions.sol:182"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)dyn_storage": {
+            "label": "uint16[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_array(t_uint32)dyn_storage": {
+            "label": "uint32[]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint8)32_storage": {
+            "label": "uint8[32]",
+            "numberOfBytes": "32"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(AdminAccess)6434": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)9328": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(PlayerNFT)11036": {
+            "label": "contract PlayerNFT",
+            "numberOfBytes": "20"
+          },
+          "t_enum(Promotion)11352": {
+            "label": "enum Promotions.Promotion",
+            "members": [
+              "NONE",
+              "STARTER",
+              "HALLOWEEN_2023",
+              "XMAS_2023",
+              "HOLIDAY3",
+              "HOLIDAY4",
+              "HOLIDAY5",
+              "HOLIDAY6",
+              "HOLIDAY7",
+              "HOLIDAY8",
+              "HOLIDAY9",
+              "HOLIDAY10"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_address,t_struct(BitMap)6054_storage)": {
+            "label": "mapping(address => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)11352,t_array(t_uint8)32_storage)": {
+            "label": "mapping(enum Promotions.Promotion => uint8[32])",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(Promotion)11352,t_struct(PromotionInfo)11319_storage)": {
+            "label": "mapping(enum Promotions.Promotion => struct Promotions.PromotionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_enum(Promotion)11352,t_array(t_uint8)32_storage))": {
+            "label": "mapping(uint256 => mapping(enum Promotions.Promotion => uint8[32]))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(BitMap)6054_storage)": {
+            "label": "mapping(uint256 => struct BitMaps.BitMap)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(BitMap)6054_storage": {
+            "label": "struct BitMaps.BitMap",
+            "members": [
+              {
+                "label": "_data",
+                "type": "t_mapping(t_uint256,t_uint256)",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PromotionInfo)11319_storage": {
+            "label": "struct Promotions.PromotionInfo",
+            "members": [
+              {
+                "label": "promotion",
+                "type": "t_enum(Promotion)11352",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "startTime",
+                "type": "t_uint40",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "endTime",
+                "type": "t_uint40",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "numDailyRandomItemsToPick",
+                "type": "t_uint8",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "minTotalXP",
+                "type": "t_uint40",
+                "offset": 12,
+                "slot": "0"
+              },
+              {
+                "label": "brushCost",
+                "type": "t_uint24",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "redeemCodeLength",
+                "type": "t_uint8",
+                "offset": 20,
+                "slot": "0"
+              },
+              {
+                "label": "adminOnly",
+                "type": "t_bool",
+                "offset": 21,
+                "slot": "0"
+              },
+              {
+                "label": "promotionTiedToUser",
+                "type": "t_bool",
+                "offset": 22,
+                "slot": "0"
+              },
+              {
+                "label": "promotionTiedToPlayer",
+                "type": "t_bool",
+                "offset": 23,
+                "slot": "0"
+              },
+              {
+                "label": "promotionMustOwnPlayer",
+                "type": "t_bool",
+                "offset": 24,
+                "slot": "0"
+              },
+              {
+                "label": "evolvedHeroOnly",
+                "type": "t_bool",
+                "offset": 25,
+                "slot": "0"
+              },
+              {
+                "label": "isMultiday",
+                "type": "t_bool",
+                "offset": 26,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysHitNeededForStreakBonus",
+                "type": "t_uint8",
+                "offset": 27,
+                "slot": "0"
+              },
+              {
+                "label": "numDaysClaimablePeriodStreakBonus",
+                "type": "t_uint8",
+                "offset": 28,
+                "slot": "0"
+              },
+              {
+                "label": "numRandomStreakBonusItemsToPick1",
+                "type": "t_uint8",
+                "offset": 29,
+                "slot": "0"
+              },
+              {
+                "label": "numRandomStreakBonusItemsToPick2",
+                "type": "t_uint8",
+                "offset": 30,
+                "slot": "0"
+              },
+              {
+                "label": "randomStreakBonusItemTokenIds1",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "1"
+              },
+              {
+                "label": "randomStreakBonusAmounts1",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "2"
+              },
+              {
+                "label": "randomStreakBonusItemTokenIds2",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "3"
+              },
+              {
+                "label": "randomStreakBonusAmounts2",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "4"
+              },
+              {
+                "label": "guaranteedStreakBonusItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "5"
+              },
+              {
+                "label": "guaranteedStreakBonusAmounts",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "6"
+              },
+              {
+                "label": "guaranteedItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "7"
+              },
+              {
+                "label": "guaranteedAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "8"
+              },
+              {
+                "label": "randomItemTokenIds",
+                "type": "t_array(t_uint16)dyn_storage",
+                "offset": 0,
+                "slot": "9"
+              },
+              {
+                "label": "randomAmounts",
+                "type": "t_array(t_uint32)dyn_storage",
+                "offset": 0,
+                "slot": "10"
+              }
+            ],
+            "numberOfBytes": "352"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
           },
           "t_uint8": {
             "label": "uint8",
