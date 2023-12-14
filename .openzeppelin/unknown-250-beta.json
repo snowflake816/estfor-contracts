@@ -169471,6 +169471,210 @@
           }
         }
       }
+    },
+    "b301f8f8460c716a39998c692b7eb17ea56cbc8ccf28965ff4cd48984c581a37": {
+      "address": "0xfc6bBC220a6dF23C861538F37378D2BB51316EF9",
+      "txHash": "0xd64c360c71a30f95e8e66081b3f54525fa647336a601ae634692ab51d74c64db",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "decorator",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_contract(IPaintSwapDecorator)857",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:27"
+          },
+          {
+            "label": "artGallery",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(IPaintSwapArtGallery)820",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:28"
+          },
+          {
+            "label": "territories",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_contract(ITerritories)874",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:29"
+          },
+          {
+            "label": "brush",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_contract(IBrushToken)797",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:30"
+          },
+          {
+            "label": "dev",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_address",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:31"
+          },
+          {
+            "label": "playerNFT",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_contract(IERC1155)201",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:32"
+          },
+          {
+            "label": "pid",
+            "offset": 20,
+            "slot": "206",
+            "type": "t_uint16",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:33"
+          },
+          {
+            "label": "nextHarvestAllowedTimestamp",
+            "offset": 22,
+            "slot": "206",
+            "type": "t_uint40",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:34"
+          },
+          {
+            "label": "numUnclaimedHarvests",
+            "offset": 27,
+            "slot": "206",
+            "type": "t_uint16",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:35"
+          },
+          {
+            "label": "lpToken",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_contract(IERC20)279",
+            "contract": "DecoratorProvider",
+            "src": "contracts\\DecoratorProvider.sol:36"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(IBrushToken)797": {
+            "label": "contract IBrushToken",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IERC1155)201": {
+            "label": "contract IERC1155",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IERC20)279": {
+            "label": "contract IERC20",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IPaintSwapArtGallery)820": {
+            "label": "contract IPaintSwapArtGallery",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IPaintSwapDecorator)857": {
+            "label": "contract IPaintSwapDecorator",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ITerritories)874": {
+            "label": "contract ITerritories",
+            "numberOfBytes": "20"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint40": {
+            "label": "uint40",
+            "numberOfBytes": "5"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
     }
   }
 }
