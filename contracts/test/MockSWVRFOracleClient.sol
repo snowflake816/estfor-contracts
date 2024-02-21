@@ -2,27 +2,17 @@
 pragma solidity ^0.8.20;
 
 interface IFulfillRandomWords {
-  function fulfillRandomWords(bytes32 requestId, bytes memory data) external;
+  function fulfillRandomWords(bytes32 requestId, uint[] calldata randomWords) external;
 }
 
-contract MockAPI3OracleClient {
+contract MockSWVRFOracleClient {
   uint counter = 1;
   uint randomWord = 1;
   uint numWords;
 
-  function makeFullRequest(
-    address,
-    bytes32,
-    address,
-    address,
-    address,
-    bytes4,
-    bytes memory _data
-  ) external returns (uint256 requestId) {
+  function requestRandomWords(uint _numWords, uint) external returns (uint256 requestId) {
     requestId = counter;
     ++counter;
-
-    (, , uint _numWords) = abi.decode(_data, (bytes32, bytes32, uint));
     numWords = _numWords;
   }
 
@@ -33,9 +23,6 @@ contract MockAPI3OracleClient {
       randomWords[i] = uint(blockhash(block.number - (i + 1)) | bytes32(randomWord));
       ++randomWord;
     }
-    bytes memory data = abi.encode(randomWords);
-    consumer.fulfillRandomWords(bytes32(_requestId), data);
+    consumer.fulfillRandomWords(bytes32(_requestId), randomWords);
   }
-
-  function setSponsorshipStatus(address, bool) external {}
 }
