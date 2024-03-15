@@ -244718,7 +244718,7 @@
             "label": "brush",
             "offset": 0,
             "slot": "202",
-            "type": "t_contract(IBrushToken)16411",
+            "type": "t_contract(IBrushToken)16345",
             "contract": "Shop",
             "src": "contracts\\Shop.sol:66"
           },
@@ -244772,7 +244772,7 @@
             "label": "bool",
             "numberOfBytes": "1"
           },
-          "t_contract(IBrushToken)16411": {
+          "t_contract(IBrushToken)16345": {
             "label": "contract IBrushToken",
             "numberOfBytes": "20"
           },
