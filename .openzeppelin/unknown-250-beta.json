@@ -247336,7 +247336,7 @@
             "label": "actions",
             "offset": 0,
             "slot": "201",
-            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)120_storage)",
+            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)16457_storage)",
             "contract": "GenericInstantVRFActionStrategy",
             "src": "contracts\\InstantVRFActionStrategies\\GenericInstantVRFActionStrategy.sol:26"
           },
@@ -247370,11 +247370,11 @@
             "label": "bool",
             "numberOfBytes": "1"
           },
-          "t_mapping(t_uint256,t_struct(InstantVRFAction)120_storage)": {
+          "t_mapping(t_uint256,t_struct(InstantVRFAction)16457_storage)": {
             "label": "mapping(uint256 => struct GenericInstantVRFActionStrategy.InstantVRFAction)",
             "numberOfBytes": "32"
           },
-          "t_struct(InstantVRFAction)120_storage": {
+          "t_struct(InstantVRFAction)16457_storage": {
             "label": "struct GenericInstantVRFActionStrategy.InstantVRFAction",
             "members": [
               {
