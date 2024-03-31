@@ -6,7 +6,7 @@ async function main() {
   console.log(`Set base uri with: ${owner.address} on chain id ${await owner.getChainId()}`);
 
   const itemNFT = await ethers.getContractAt("ItemNFT", ITEM_NFT_ADDRESS);
-  await itemNFT.setBaseURI("ipfs://QmUNwTAfjrGrhEHsGEmKf6B216G3J8kcTgeEFtqEsqibqe/");
+  await itemNFT.setBaseURI("ipfs://QmeLS5w8gR1oSxTebz89MwMe7mc8o27nV4FYdkWUNQkbsD/");
 }
 
 main().catch((error) => {
