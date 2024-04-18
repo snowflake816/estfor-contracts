@@ -2130,7 +2130,14 @@
           },
           "t_enum(BoostType)12994": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)13028": {
@@ -2870,7 +2877,14 @@
           },
           "t_enum(BoostType)12994": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13010": {
@@ -3743,7 +3757,14 @@
           },
           "t_enum(BoostType)13036": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13052": {
@@ -4321,7 +4342,14 @@
           },
           "t_enum(BoostType)13109": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13125": {
@@ -4899,7 +4927,14 @@
           },
           "t_enum(BoostType)13858": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13874": {
@@ -5772,7 +5807,14 @@
           },
           "t_enum(BoostType)13163": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13179": {
@@ -6350,7 +6392,14 @@
           },
           "t_enum(BoostType)13856": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)13872": {
@@ -7954,7 +8003,14 @@
           },
           "t_enum(BoostType)20954": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)20894": {
@@ -8866,12 +8922,27 @@
           },
           "t_enum(BoostType)20954": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)20962": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21034": {
@@ -9537,12 +9608,27 @@
           },
           "t_enum(BoostType)20954": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)20962": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21034": {
@@ -10208,12 +10294,27 @@
           },
           "t_enum(BoostType)20954": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)20962": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21034": {
@@ -10879,12 +10980,27 @@
           },
           "t_enum(BoostType)21844": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)21852": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21924": {
@@ -11550,12 +11666,27 @@
           },
           "t_enum(BoostType)20995": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)21003": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21075": {
@@ -12221,12 +12352,27 @@
           },
           "t_enum(BoostType)21111": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)21119": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21191": {
@@ -12892,12 +13038,27 @@
           },
           "t_enum(BoostType)21144": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)21152": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)21224": {
@@ -14279,12 +14440,27 @@
           },
           "t_enum(BoostType)22389": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22397": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22469": {
@@ -14950,12 +15126,27 @@
           },
           "t_enum(BoostType)22389": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22397": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "MELEE", "RANGED", "MAGIC", "MELEE_DEFENCE", "RANGE_DEFENCE", "MAGIC_DEFENCE"],
+            "members": [
+              "NONE",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "MELEE_DEFENCE",
+              "RANGE_DEFENCE",
+              "MAGIC_DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22469": {
@@ -16799,7 +16990,14 @@
           },
           "t_enum(BoostType)22410": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)22350": {
@@ -17744,12 +17942,23 @@
           },
           "t_enum(BoostType)22410": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22414": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22488": {
@@ -18393,7 +18602,14 @@
           },
           "t_enum(BoostType)23239": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)23179": {
@@ -19140,7 +19356,14 @@
           },
           "t_enum(BoostType)32819": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)32759": {
@@ -20090,12 +20313,23 @@
           },
           "t_enum(BoostType)22499": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22503": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22577": {
@@ -21189,12 +21423,23 @@
           },
           "t_enum(BoostType)32820": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)32824": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)32898": {
@@ -21838,7 +22083,14 @@
           },
           "t_enum(BoostType)23331": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)23271": {
@@ -23715,7 +23967,14 @@
           },
           "t_enum(BoostType)22836": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)22776": {
@@ -24684,12 +24943,23 @@
           },
           "t_enum(BoostType)22836": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22840": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22914": {
@@ -25443,12 +25713,23 @@
           },
           "t_enum(BoostType)33181": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)33185": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)33259": {
@@ -26202,12 +26483,23 @@
           },
           "t_enum(BoostType)22914": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22918": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)22992": {
@@ -26961,12 +27253,23 @@
           },
           "t_enum(BoostType)16838": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)16842": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)16916": {
@@ -28259,7 +28562,14 @@
           },
           "t_enum(BoostType)24208": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)24150": {
@@ -29228,12 +29538,23 @@
           },
           "t_enum(BoostType)24208": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)24212": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)24286": {
@@ -30602,12 +30923,23 @@
           },
           "t_enum(BoostType)33307": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)33311": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)33385": {
@@ -31357,12 +31689,23 @@
           },
           "t_enum(BoostType)22962": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)22966": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)23040": {
@@ -32973,7 +33316,14 @@
           },
           "t_enum(BoostType)29799": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)29735": {
@@ -35075,12 +35425,23 @@
           },
           "t_enum(BoostType)29799": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)29803": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)29877": {
@@ -36341,12 +36702,23 @@
           },
           "t_enum(BoostType)40737": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)40741": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)40815": {
@@ -37124,12 +37496,23 @@
           },
           "t_enum(BoostType)28279": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)28283": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)28357": {
@@ -39513,7 +39896,14 @@
           },
           "t_enum(BoostType)33889": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)33823": {
@@ -40834,7 +41224,13 @@
           },
           "t_enum(ClanRank)9592": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -41365,12 +41761,23 @@
           },
           "t_enum(BoostType)33889": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)33893": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)33997": {
@@ -41990,7 +42397,13 @@
           },
           "t_enum(ClanRank)9593": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -43479,7 +43892,14 @@
           },
           "t_enum(BoostType)35443": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)35375": {
@@ -44839,7 +45259,13 @@
           },
           "t_enum(ClanRank)7108": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -45378,12 +45804,23 @@
           },
           "t_enum(BoostType)33874": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)33878": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)33978": {
@@ -47937,12 +48374,23 @@
           },
           "t_enum(BoostType)35524": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)35528": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)35628": {
@@ -49205,12 +49653,23 @@
           },
           "t_enum(BoostType)33822": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)33826": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)33926": {
@@ -50824,7 +51283,13 @@
           },
           "t_enum(ClanRank)7108": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -51883,7 +52348,14 @@
           },
           "t_enum(BoostType)34492": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)34580": {
@@ -53243,7 +53715,13 @@
           },
           "t_enum(ClanRank)7116": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -53782,12 +54260,23 @@
           },
           "t_enum(BoostType)34492": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)34550": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)34514": {
@@ -54528,7 +55017,13 @@
           },
           "t_enum(ClanRank)7116": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -56831,7 +57326,14 @@
           },
           "t_enum(BoostType)44269": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)44357": {
@@ -57451,12 +57953,23 @@
           },
           "t_enum(BoostType)34551": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)34609": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)34573": {
@@ -58347,12 +58860,23 @@
           },
           "t_enum(BoostType)46977": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)47035": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)46999": {
@@ -59143,7 +59667,14 @@
           },
           "t_enum(BoostType)36524": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)36612": {
@@ -61024,7 +61555,13 @@
           },
           "t_enum(ClanRank)9398": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -62263,7 +62800,14 @@
           },
           "t_enum(BoostType)45084": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)45172": {
@@ -62783,7 +63327,14 @@
           },
           "t_enum(BoostType)37071": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)37159": {
@@ -63247,7 +63798,13 @@
           },
           "t_enum(ClanRank)7116": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -63798,7 +64355,14 @@
           },
           "t_enum(BoostType)37265": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)37353": {
@@ -65594,12 +66158,23 @@
           },
           "t_enum(BoostType)35287": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)35345": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)35309": {
@@ -66424,7 +66999,14 @@
           },
           "t_enum(BoostType)36962": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)37050": {
@@ -67714,12 +68296,23 @@
           },
           "t_enum(BoostType)26287": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)26345": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)26309": {
@@ -68814,12 +69407,23 @@
           },
           "t_enum(BoostType)37524": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)37582": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)37546": {
@@ -70018,7 +70622,14 @@
           },
           "t_enum(BoostType)48539": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)48627": {
@@ -70998,7 +71609,13 @@
           },
           "t_enum(ClanRank)6694": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -71381,7 +71998,13 @@
           },
           "t_enum(ClanRank)7097": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -71920,12 +72543,23 @@
           },
           "t_enum(BoostType)45681": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)45739": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)45703": {
@@ -72828,12 +73462,23 @@
           },
           "t_enum(BoostType)39540": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39622": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39586": {
@@ -75854,12 +76499,23 @@
           },
           "t_enum(BoostType)35917": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)35999": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)35963": {
@@ -77124,7 +77780,14 @@
           },
           "t_enum(BoostType)39777": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)39889": {
@@ -83050,7 +83713,14 @@
           },
           "t_enum(BoostType)49844": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)49956": {
@@ -84490,7 +85160,13 @@
           },
           "t_enum(ClanRank)9765": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -85033,12 +85709,23 @@
           },
           "t_enum(BoostType)49844": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)49926": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)49890": {
@@ -87016,12 +87703,23 @@
           },
           "t_enum(BoostType)39001": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39083": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39047": {
@@ -87976,12 +88674,23 @@
           },
           "t_enum(BoostType)40864": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)40946": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)40910": {
@@ -88936,12 +89645,23 @@
           },
           "t_enum(BoostType)40864": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)40946": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)40910": {
@@ -90549,7 +91269,14 @@
           },
           "t_enum(BoostType)28161": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)28273": {
@@ -91942,12 +92669,23 @@
           },
           "t_enum(BoostType)40794": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)40876": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)40840": {
@@ -94144,12 +94882,23 @@
           },
           "t_enum(BoostType)43312": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)43394": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)43358": {
@@ -96455,12 +97204,23 @@
           },
           "t_enum(BoostType)39162": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39244": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39208": {
@@ -97353,7 +98113,14 @@
           },
           "t_enum(BoostType)52109": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)52223": {
@@ -99714,7 +100481,14 @@
           },
           "t_enum(BoostType)52109": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)52223": {
@@ -101690,7 +102464,13 @@
           },
           "t_enum(ClanRank)6712": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -102141,7 +102921,14 @@
           },
           "t_enum(BoostType)52454": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)52569": {
@@ -103676,12 +104463,23 @@
           },
           "t_enum(BoostType)39753": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39835": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39799": {
@@ -106702,7 +107500,14 @@
           },
           "t_enum(BoostType)41656": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)41771": {
@@ -107261,7 +108066,14 @@
           },
           "t_enum(BoostType)41715": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)41830": {
@@ -107948,12 +108760,23 @@
           },
           "t_enum(BoostType)39809": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39891": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39855": {
@@ -109858,12 +110681,23 @@
           },
           "t_enum(BoostType)39823": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39905": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39869": {
@@ -112114,7 +112948,13 @@
           },
           "t_enum(ClanRank)6712": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -112497,7 +113337,13 @@
           },
           "t_enum(ClanRank)6714": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -112880,7 +113726,13 @@
           },
           "t_enum(ClanRank)6722": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -114372,7 +115224,14 @@
           },
           "t_enum(BoostType)31128": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)31243": {
@@ -115059,12 +115918,23 @@
           },
           "t_enum(BoostType)39595": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39677": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39641": {
@@ -122176,7 +123046,14 @@
           },
           "t_enum(BoostType)43449": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)43564": {
@@ -124591,7 +125468,13 @@
           },
           "t_enum(ClanRank)6720": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -125170,12 +126053,23 @@
           },
           "t_enum(BoostType)39703": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)39785": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)39749": {
@@ -126961,12 +127855,23 @@
           },
           "t_enum(BoostType)44892": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)44974": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)44938": {
@@ -128231,7 +129136,13 @@
           },
           "t_enum(ClanRank)9819": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -128620,7 +129531,13 @@
           },
           "t_enum(ClanRank)6741": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -129869,7 +130786,13 @@
           },
           "t_enum(ClanRank)6187": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -130294,7 +131217,13 @@
           },
           "t_enum(ClanRank)6197": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -131347,12 +132276,23 @@
           },
           "t_enum(BoostType)56194": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)56276": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)56240": {
@@ -132397,12 +133337,23 @@
           },
           "t_enum(BoostType)40922": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)41004": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)40968": {
@@ -137179,7 +138130,14 @@
           },
           "t_enum(ClanRank)6198": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -137604,7 +138562,14 @@
           },
           "t_enum(ClanRank)6198": {
             "label": "enum Clans.ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -138225,12 +139190,23 @@
           },
           "t_enum(BoostType)29997": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)30079": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)30043": {
@@ -139303,12 +140279,23 @@
           },
           "t_enum(BoostType)30048": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)30130": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)30094": {
@@ -140249,7 +141236,14 @@
           },
           "t_enum(BoostType)13462": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(EquipPosition)13577": {
@@ -141250,12 +142244,23 @@
           },
           "t_enum(BoostType)30513": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)30595": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)30559": {
@@ -144633,7 +145638,11 @@
           },
           "t_enum(InstantActionType)5192": {
             "label": "enum InstantActions.InstantActionType",
-            "members": ["NONE", "FORGING_COMBINE", "GENERIC"],
+            "members": [
+              "NONE",
+              "FORGING_COMBINE",
+              "GENERIC"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)14263": {
@@ -146212,12 +147221,23 @@
           },
           "t_enum(BoostType)38583": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)38665": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)38629": {
@@ -147290,12 +148310,23 @@
           },
           "t_enum(BoostType)38583": {
             "label": "enum BoostType",
-            "members": ["NONE", "ANY_XP", "COMBAT_XP", "NON_COMBAT_XP", "GATHERING", "ABSENCE"],
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(CombatStyle)38665": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)38629": {
@@ -148076,7 +149107,11 @@
           },
           "t_enum(InstantActionType)20229": {
             "label": "enum InstantActions.InstantActionType",
-            "members": ["NONE", "FORGING_COMBINE", "GENERIC"],
+            "members": [
+              "NONE",
+              "FORGING_COMBINE",
+              "GENERIC"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)62304": {
@@ -155436,7 +156471,14 @@
           },
           "t_enum(ClanRank)29430": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -174193,7 +175235,14 @@
           },
           "t_enum(ClanRank)29466": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -177190,7 +178239,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -177635,7 +178691,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -178676,7 +179739,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -179749,7 +180819,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -180822,7 +181899,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -182401,7 +183485,7 @@
             "label": "bankRegistry",
             "offset": 6,
             "slot": "0",
-            "type": "t_contract(BankRegistry)9012",
+            "type": "t_contract(BankRegistry)13874",
             "contract": "Bank",
             "src": "contracts\\Clans\\Bank.sol:38"
           },
@@ -182427,7 +183511,7 @@
             "label": "bool",
             "numberOfBytes": "1"
           },
-          "t_contract(BankRegistry)9012": {
+          "t_contract(BankRegistry)13874": {
             "label": "contract BankRegistry",
             "numberOfBytes": "20"
           },
@@ -182689,7 +183773,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -184620,7 +185711,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -187591,7 +188689,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -191164,7 +192269,14 @@
           },
           "t_enum(ClanRank)29498": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -196477,7 +197589,14 @@
           },
           "t_enum(ClanRank)29510": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -198433,7 +199552,11 @@
           },
           "t_enum(CombatStyle)31237": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)31201": {
@@ -209650,7 +210773,14 @@
           },
           "t_enum(ClanRank)29387": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -226968,7 +228098,14 @@
           },
           "t_enum(ClanRank)10570": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -227413,7 +228550,14 @@
           },
           "t_enum(ClanRank)10579": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -231206,7 +232350,14 @@
           },
           "t_enum(ClanRank)29444": {
             "label": "enum ClanRank",
-            "members": ["NONE", "COMMONER", "SCOUT", "TREASURER", "LEADER", "OWNER"],
+            "members": [
+              "NONE",
+              "COMMONER",
+              "SCOUT",
+              "TREASURER",
+              "LEADER",
+              "OWNER"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_string_memory_ptr,t_bool)": {
@@ -235466,7 +236617,11 @@
           },
           "t_enum(CombatStyle)31610": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)31574": {
@@ -243727,7 +244882,12 @@
           },
           "t_enum(InstantVRFActionType)56904": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)22610_storage)": {
@@ -244366,7 +245526,12 @@
           },
           "t_enum(InstantVRFActionType)37111": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)11500_storage)": {
@@ -245560,7 +246725,12 @@
           },
           "t_enum(InstantVRFActionType)42792": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)17217_storage)": {
@@ -245877,7 +247047,12 @@
           },
           "t_enum(InstantVRFActionType)35402": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)12142_storage)": {
@@ -246338,7 +247513,12 @@
           },
           "t_enum(InstantVRFActionType)45264": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)11497_storage)": {
@@ -247703,7 +248883,14 @@
           },
           "t_enum(PetSkin)12123": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12076": {
@@ -248448,7 +249635,11 @@
           },
           "t_enum(CombatStyle)35208": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)35172": {
@@ -249799,7 +250990,12 @@
           },
           "t_enum(InstantVRFActionType)38590": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)11495_storage)": {
@@ -250351,7 +251547,14 @@
           },
           "t_enum(PetSkin)12137": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12090": {
@@ -250852,7 +252055,12 @@
           },
           "t_enum(InstantVRFActionType)42628": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)14115_storage)": {
@@ -251288,7 +252496,14 @@
           },
           "t_enum(PetSkin)12136": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12089": {
@@ -251900,7 +253115,14 @@
           },
           "t_enum(PetSkin)12432": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12385": {
@@ -252401,7 +253623,12 @@
           },
           "t_enum(InstantVRFActionType)38828": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)11495_storage)": {
@@ -252841,7 +254068,14 @@
           },
           "t_enum(PetSkin)12439": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12392": {
@@ -253342,7 +254576,12 @@
           },
           "t_enum(InstantVRFActionType)37981": {
             "label": "enum InstantVRFActionType",
-            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
             "numberOfBytes": "1"
           },
           "t_mapping(t_bytes32,t_struct(Player)11495_storage)": {
@@ -253782,7 +255021,14 @@
           },
           "t_enum(PetSkin)12430": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12383": {
@@ -254394,7 +255640,14 @@
           },
           "t_enum(PetSkin)12442": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12395": {
@@ -256198,7 +257451,7 @@
             "label": "items",
             "offset": 0,
             "slot": "310",
-            "type": "t_mapping(t_uint256,t_struct(Item)25375_storage)",
+            "type": "t_mapping(t_uint256,t_struct(Item)25379_storage)",
             "contract": "ItemNFT",
             "src": "contracts\\ItemNFT.sol:64"
           },
@@ -256214,7 +257467,7 @@
             "label": "bankFactory",
             "offset": 0,
             "slot": "312",
-            "type": "t_contract(IBankFactory)26455",
+            "type": "t_contract(IBankFactory)26459",
             "contract": "ItemNFT",
             "src": "contracts\\ItemNFT.sol:67"
           },
@@ -256304,7 +257557,7 @@
             "label": "contract AdminAccess",
             "numberOfBytes": "20"
           },
-          "t_contract(IBankFactory)26455": {
+          "t_contract(IBankFactory)26459": {
             "label": "contract IBankFactory",
             "numberOfBytes": "20"
           },
@@ -256328,7 +257581,7 @@
             ],
             "numberOfBytes": "1"
           },
-          "t_enum(EquipPosition)25301": {
+          "t_enum(EquipPosition)25305": {
             "label": "enum EquipPosition",
             "members": [
               "NONE",
@@ -256431,7 +257684,7 @@
             "label": "mapping(uint256 => struct CombatStats)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(Item)25375_storage)": {
+          "t_mapping(t_uint256,t_struct(Item)25379_storage)": {
             "label": "mapping(uint256 => struct Item)",
             "numberOfBytes": "32"
           },
@@ -256491,12 +257744,12 @@
             ],
             "numberOfBytes": "32"
           },
-          "t_struct(Item)25375_storage": {
+          "t_struct(Item)25379_storage": {
             "label": "struct Item",
             "members": [
               {
                 "label": "equipPosition",
-                "type": "t_enum(EquipPosition)25301",
+                "type": "t_enum(EquipPosition)25305",
                 "offset": 0,
                 "slot": "0"
               },
@@ -257434,7 +258687,14 @@
           },
           "t_enum(PetSkin)12487": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12440": {
@@ -258062,7 +259322,14 @@
           },
           "t_enum(PetSkin)12490": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12443": {
@@ -258999,7 +260266,11 @@
           },
           "t_enum(InstantActionType)5123": {
             "label": "enum InstantActions.InstantActionType",
-            "members": ["NONE", "FORGING_COMBINE", "GENERIC"],
+            "members": [
+              "NONE",
+              "FORGING_COMBINE",
+              "GENERIC"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)14901": {
@@ -259816,7 +261087,11 @@
           },
           "t_enum(CombatStyle)35233": {
             "label": "enum CombatStyle",
-            "members": ["NONE", "ATTACK", "DEFENCE"],
+            "members": [
+              "NONE",
+              "ATTACK",
+              "DEFENCE"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)35197": {
@@ -261146,7 +262421,14 @@
           },
           "t_enum(PetSkin)12490": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12443": {
@@ -261774,7 +263056,14 @@
           },
           "t_enum(PetSkin)12498": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12451": {
@@ -262402,7 +263691,14 @@
           },
           "t_enum(PetSkin)12500": {
             "label": "enum PetSkin",
-            "members": ["NONE", "DEFAULT", "OG", "ONEKIN", "FROST", "CRYSTAL"],
+            "members": [
+              "NONE",
+              "DEFAULT",
+              "OG",
+              "ONEKIN",
+              "FROST",
+              "CRYSTAL"
+            ],
             "numberOfBytes": "1"
           },
           "t_enum(Skill)12453": {
@@ -262708,6 +264004,1057 @@
           "t_uint72": {
             "label": "uint72",
             "numberOfBytes": "9"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "afcb4263c3c6b6252639db43e6d76cd4c1069b8908d639674ec9ff777cad33d1": {
+      "address": "0xd0E90CDa0f17DcAC80900082Df36829eb10b3736",
+      "txHash": "0x37ebb7ca9cb1aef2b764c6f865768a99427e5b392980ff6adea50f07e48e3e3f",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC165Upgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\introspection\\ERC165Upgradeable.sol:40"
+          },
+          {
+            "label": "_balances",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_mapping(t_uint256,t_mapping(t_address,t_uint256))",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:43"
+          },
+          {
+            "label": "_operatorApprovals",
+            "offset": 0,
+            "slot": "102",
+            "type": "t_mapping(t_address,t_mapping(t_address,t_bool))",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:46"
+          },
+          {
+            "label": "_uri",
+            "offset": 0,
+            "slot": "103",
+            "type": "t_string_storage",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:49"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "104",
+            "type": "t_array(t_uint256)47_storage",
+            "contract": "ERC1155Upgradeable",
+            "src": "contracts\\ozUpgradeable\\token\\ERC1155\\ERC1155Upgradeable.sol:549"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "251",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "252",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "world",
+            "offset": 0,
+            "slot": "301",
+            "type": "t_contract(World)10337",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:46"
+          },
+          {
+            "label": "isBeta",
+            "offset": 20,
+            "slot": "301",
+            "type": "t_bool",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:47"
+          },
+          {
+            "label": "baseURI",
+            "offset": 0,
+            "slot": "302",
+            "type": "t_string_storage",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:48"
+          },
+          {
+            "label": "itemBalances",
+            "offset": 0,
+            "slot": "303",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:51"
+          },
+          {
+            "label": "timestampFirstMint",
+            "offset": 0,
+            "slot": "304",
+            "type": "t_mapping(t_uint256,t_uint256)",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:52"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "305",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:54"
+          },
+          {
+            "label": "shop",
+            "offset": 0,
+            "slot": "306",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:55"
+          },
+          {
+            "label": "totalSupplyAll_",
+            "offset": 20,
+            "slot": "306",
+            "type": "t_uint16",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:56"
+          },
+          {
+            "label": "royaltyReceiver",
+            "offset": 0,
+            "slot": "307",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:59"
+          },
+          {
+            "label": "royaltyFee",
+            "offset": 20,
+            "slot": "307",
+            "type": "t_uint8",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:60"
+          },
+          {
+            "label": "tokenURIs",
+            "offset": 0,
+            "slot": "308",
+            "type": "t_mapping(t_uint256,t_string_storage)",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:62"
+          },
+          {
+            "label": "combatStats",
+            "offset": 0,
+            "slot": "309",
+            "type": "t_mapping(t_uint256,t_struct(CombatStats)13440_storage)",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:63"
+          },
+          {
+            "label": "items",
+            "offset": 0,
+            "slot": "310",
+            "type": "t_mapping(t_uint256,t_struct(Item)13647_storage)",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:64"
+          },
+          {
+            "label": "adminAccess",
+            "offset": 0,
+            "slot": "311",
+            "type": "t_contract(AdminAccess)5009",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:66"
+          },
+          {
+            "label": "bankFactory",
+            "offset": 0,
+            "slot": "312",
+            "type": "t_contract(IBankFactory)14706",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:67"
+          },
+          {
+            "label": "promotions",
+            "offset": 0,
+            "slot": "313",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:68"
+          },
+          {
+            "label": "instantActions",
+            "offset": 0,
+            "slot": "314",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:69"
+          },
+          {
+            "label": "territories",
+            "offset": 0,
+            "slot": "315",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:70"
+          },
+          {
+            "label": "lockedBankVaults",
+            "offset": 0,
+            "slot": "316",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:71"
+          },
+          {
+            "label": "bazaar",
+            "offset": 0,
+            "slot": "317",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:72"
+          },
+          {
+            "label": "instantVRFActions",
+            "offset": 0,
+            "slot": "318",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:73"
+          },
+          {
+            "label": "passiveActions",
+            "offset": 0,
+            "slot": "319",
+            "type": "t_address",
+            "contract": "ItemNFT",
+            "src": "contracts\\ItemNFT.sol:74"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint256)47_storage": {
+            "label": "uint256[47]",
+            "numberOfBytes": "1504"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes1": {
+            "label": "bytes1",
+            "numberOfBytes": "1"
+          },
+          "t_contract(AdminAccess)5009": {
+            "label": "contract AdminAccess",
+            "numberOfBytes": "20"
+          },
+          "t_contract(IBankFactory)14706": {
+            "label": "contract IBankFactory",
+            "numberOfBytes": "20"
+          },
+          "t_contract(World)10337": {
+            "label": "contract World",
+            "numberOfBytes": "20"
+          },
+          "t_enum(BoostType)13362": {
+            "label": "enum BoostType",
+            "members": [
+              "NONE",
+              "ANY_XP",
+              "COMBAT_XP",
+              "NON_COMBAT_XP",
+              "GATHERING",
+              "ABSENCE",
+              "PASSIVE_SKIP_CHANCE",
+              "PVP_BLOCK",
+              "PVP_REATTACK",
+              "PVP_SUPER_ATTACK"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(EquipPosition)13573": {
+            "label": "enum EquipPosition",
+            "members": [
+              "NONE",
+              "HEAD",
+              "NECK",
+              "BODY",
+              "ARMS",
+              "LEGS",
+              "FEET",
+              "SPARE1",
+              "SPARE2",
+              "LEFT_HAND",
+              "RIGHT_HAND",
+              "BOTH_HANDS",
+              "QUIVER",
+              "MAGIC_BAG",
+              "FOOD",
+              "AUX",
+              "BOOST_VIAL",
+              "EXTRA_BOOST_VIAL",
+              "GLOBAL_BOOST_VIAL",
+              "CLAN_BOOST_VIAL",
+              "PASSIVE_BOOST_VIAL",
+              "LOCKED_VAULT",
+              "TERRITORY"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_enum(Skill)13408": {
+            "label": "enum Skill",
+            "members": [
+              "NONE",
+              "COMBAT",
+              "MELEE",
+              "RANGED",
+              "MAGIC",
+              "DEFENCE",
+              "HEALTH",
+              "RESERVED_COMBAT",
+              "MINING",
+              "WOODCUTTING",
+              "FISHING",
+              "SMITHING",
+              "THIEVING",
+              "CRAFTING",
+              "COOKING",
+              "FIREMAKING",
+              "AGILITY",
+              "ALCHEMY",
+              "FLETCHING",
+              "FORGING",
+              "RESERVED2",
+              "RESERVED3",
+              "RESERVED4",
+              "RESERVED5",
+              "RESERVED6",
+              "RESERVED7",
+              "RESERVED8",
+              "RESERVED9",
+              "RESERVED10",
+              "RESERVED11",
+              "RESERVED12",
+              "RESERVED13",
+              "RESERVED14",
+              "RESERVED15",
+              "RESERVED16",
+              "RESERVED17",
+              "RESERVED18",
+              "RESERVED19",
+              "RESERVED20",
+              "TRAVELING"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_int16": {
+            "label": "int16",
+            "numberOfBytes": "2"
+          },
+          "t_mapping(t_address,t_bool)": {
+            "label": "mapping(address => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_mapping(t_address,t_bool))": {
+            "label": "mapping(address => mapping(address => bool))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_address,t_uint256)": {
+            "label": "mapping(address => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_mapping(t_address,t_uint256))": {
+            "label": "mapping(uint256 => mapping(address => uint256))",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_string_storage)": {
+            "label": "mapping(uint256 => string)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(CombatStats)13440_storage)": {
+            "label": "mapping(uint256 => struct CombatStats)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(Item)13647_storage)": {
+            "label": "mapping(uint256 => struct Item)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_uint256)": {
+            "label": "mapping(uint256 => uint256)",
+            "numberOfBytes": "32"
+          },
+          "t_string_storage": {
+            "label": "string",
+            "numberOfBytes": "32"
+          },
+          "t_struct(CombatStats)13440_storage": {
+            "label": "struct CombatStats",
+            "members": [
+              {
+                "label": "melee",
+                "type": "t_int16",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "magic",
+                "type": "t_int16",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "ranged",
+                "type": "t_int16",
+                "offset": 4,
+                "slot": "0"
+              },
+              {
+                "label": "health",
+                "type": "t_int16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "meleeDefence",
+                "type": "t_int16",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "magicDefence",
+                "type": "t_int16",
+                "offset": 10,
+                "slot": "0"
+              },
+              {
+                "label": "rangedDefence",
+                "type": "t_int16",
+                "offset": 12,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(Item)13647_storage": {
+            "label": "struct Item",
+            "members": [
+              {
+                "label": "equipPosition",
+                "type": "t_enum(EquipPosition)13573",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "packedData",
+                "type": "t_bytes1",
+                "offset": 1,
+                "slot": "0"
+              },
+              {
+                "label": "isTransferable",
+                "type": "t_bool",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "healthRestored",
+                "type": "t_uint16",
+                "offset": 3,
+                "slot": "0"
+              },
+              {
+                "label": "boostType",
+                "type": "t_enum(BoostType)13362",
+                "offset": 5,
+                "slot": "0"
+              },
+              {
+                "label": "boostValue",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "boostDuration",
+                "type": "t_uint24",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "melee",
+                "type": "t_int16",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "magic",
+                "type": "t_int16",
+                "offset": 13,
+                "slot": "0"
+              },
+              {
+                "label": "ranged",
+                "type": "t_int16",
+                "offset": 15,
+                "slot": "0"
+              },
+              {
+                "label": "meleeDefence",
+                "type": "t_int16",
+                "offset": 17,
+                "slot": "0"
+              },
+              {
+                "label": "magicDefence",
+                "type": "t_int16",
+                "offset": 19,
+                "slot": "0"
+              },
+              {
+                "label": "rangedDefence",
+                "type": "t_int16",
+                "offset": 21,
+                "slot": "0"
+              },
+              {
+                "label": "health",
+                "type": "t_int16",
+                "offset": 23,
+                "slot": "0"
+              },
+              {
+                "label": "skill",
+                "type": "t_enum(Skill)13408",
+                "offset": 25,
+                "slot": "0"
+              },
+              {
+                "label": "minXP",
+                "type": "t_uint32",
+                "offset": 26,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "ce376ffdf9156a96b3eef7df1dc8e3e489f94e304ed8724d7fd4921793c9bd65": {
+      "address": "0x217bAcDfC101e6423A3e0526B81a688532E09219",
+      "txHash": "0x95b57c1a197d96e19027d16c470943b8c9ad3e59b0b851623f5202f652671b8b",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_contract(ItemNFT)26861",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:86"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(Players)35639",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:87"
+          },
+          {
+            "label": "playerActionInfos",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_mapping(t_uint256,t_struct(PlayerActionInfo)23114_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:88"
+          },
+          {
+            "label": "actions",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)23131_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:89"
+          },
+          {
+            "label": "requestIdToPlayer",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_bytes32,t_struct(Player)23136_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:90"
+          },
+          {
+            "label": "strategies",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(InstantVRFActionType)63854,t_address)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:91"
+          },
+          {
+            "label": "vrfRequestInfo",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_contract(VRFRequestInfo)47240",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:93"
+          },
+          {
+            "label": "gasCostPerUnit",
+            "offset": 20,
+            "slot": "207",
+            "type": "t_uint64",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:94"
+          },
+          {
+            "label": "oracle",
+            "offset": 0,
+            "slot": "208",
+            "type": "t_address",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:96"
+          },
+          {
+            "label": "samWitchVRF",
+            "offset": 0,
+            "slot": "209",
+            "type": "t_contract(ISamWitchVRF)64808",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:97"
+          },
+          {
+            "label": "petNFT",
+            "offset": 0,
+            "slot": "210",
+            "type": "t_contract(PetNFT)31719",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:98"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)10_storage": {
+            "label": "uint16[10]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes1": {
+            "label": "bytes1",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ISamWitchVRF)64808": {
+            "label": "contract ISamWitchVRF",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)26861": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(PetNFT)31719": {
+            "label": "contract PetNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(Players)35639": {
+            "label": "contract Players",
+            "numberOfBytes": "20"
+          },
+          "t_contract(VRFRequestInfo)47240": {
+            "label": "contract VRFRequestInfo",
+            "numberOfBytes": "20"
+          },
+          "t_enum(InstantVRFActionType)63854": {
+            "label": "enum InstantVRFActionType",
+            "members": [
+              "NONE",
+              "GENERIC",
+              "FORGING",
+              "EGG"
+            ],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_bytes32,t_struct(Player)23136_storage)": {
+            "label": "mapping(bytes32 => struct InstantVRFActions.Player)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(InstantVRFActionType)63854,t_address)": {
+            "label": "mapping(enum InstantVRFActionType => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(InstantVRFAction)23131_storage)": {
+            "label": "mapping(uint256 => struct InstantVRFActions.InstantVRFAction)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerActionInfo)23114_storage)": {
+            "label": "mapping(uint256 => struct InstantVRFActions.PlayerActionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(InstantVRFAction)23131_storage": {
+            "label": "struct InstantVRFActions.InstantVRFAction",
+            "members": [
+              {
+                "label": "inputTokenId1",
+                "type": "t_uint16",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount1",
+                "type": "t_uint8",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "inputTokenId2",
+                "type": "t_uint16",
+                "offset": 3,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount2",
+                "type": "t_uint8",
+                "offset": 5,
+                "slot": "0"
+              },
+              {
+                "label": "inputTokenId3",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount3",
+                "type": "t_uint24",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "packedData",
+                "type": "t_bytes1",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "strategy",
+                "type": "t_address",
+                "offset": 12,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(Player)23136_storage": {
+            "label": "struct InstantVRFActions.Player",
+            "members": [
+              {
+                "label": "owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "playerId",
+                "type": "t_uint64",
+                "offset": 20,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerActionInfo)23114_storage": {
+            "label": "struct InstantVRFActions.PlayerActionInfo",
+            "members": [
+              {
+                "label": "actionIdAmountPairs",
+                "type": "t_array(t_uint16)10_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "6c6837855159b6a494c964481402382d7e301a37fb36b357aa0b39cff36ca1c7": {
+      "address": "0x268de5045E79e836Ef1A0C8870e17256c3557f02",
+      "txHash": "0xe37dd9d78fb4fd6aa0cbd2b1decf7bc9b33e7998033a86a1c861277ac5653db0",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:62",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "@openzeppelin\\contracts\\proxy\\utils\\Initializable.sol:67"
+          },
+          {
+            "label": "clanId",
+            "offset": 2,
+            "slot": "0",
+            "type": "t_uint32",
+            "contract": "Bank",
+            "src": "contracts\\Clans\\Bank.sol:44"
+          },
+          {
+            "label": "bankRegistry",
+            "offset": 6,
+            "slot": "0",
+            "type": "t_contract(BankRegistry)14064",
+            "contract": "Bank",
+            "src": "contracts\\Clans\\Bank.sol:45"
+          },
+          {
+            "label": "uniqueItemCount",
+            "offset": 26,
+            "slot": "0",
+            "type": "t_uint16",
+            "contract": "Bank",
+            "src": "contracts\\Clans\\Bank.sol:46"
+          },
+          {
+            "label": "reentrantStatus",
+            "offset": 28,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Bank",
+            "src": "contracts\\Clans\\Bank.sol:47"
+          },
+          {
+            "label": "uniqueItems",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_mapping(t_uint256,t_bool)",
+            "contract": "Bank",
+            "src": "contracts\\Clans\\Bank.sol:48"
+          }
+        ],
+        "types": {
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_contract(BankRegistry)14064": {
+            "label": "contract BankRegistry",
+            "numberOfBytes": "20"
+          },
+          "t_mapping(t_uint256,t_bool)": {
+            "label": "mapping(uint256 => bool)",
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint32": {
+            "label": "uint32",
+            "numberOfBytes": "4"
           },
           "t_uint8": {
             "label": "uint8",
