@@ -263404,7 +263404,7 @@
             "label": "itemNFT",
             "offset": 0,
             "slot": "201",
-            "type": "t_contract(ItemNFT)26861",
+            "type": "t_contract(ItemNFT)29848",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:86"
           },
@@ -263412,7 +263412,7 @@
             "label": "players",
             "offset": 0,
             "slot": "202",
-            "type": "t_contract(Players)35639",
+            "type": "t_contract(Players)38630",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:87"
           },
@@ -263420,7 +263420,7 @@
             "label": "playerActionInfos",
             "offset": 0,
             "slot": "203",
-            "type": "t_mapping(t_uint256,t_struct(PlayerActionInfo)23114_storage)",
+            "type": "t_mapping(t_uint256,t_struct(PlayerActionInfo)26067_storage)",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:88"
           },
@@ -263428,7 +263428,7 @@
             "label": "actions",
             "offset": 0,
             "slot": "204",
-            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)23131_storage)",
+            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)26084_storage)",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:89"
           },
@@ -263436,7 +263436,7 @@
             "label": "requestIdToPlayer",
             "offset": 0,
             "slot": "205",
-            "type": "t_mapping(t_bytes32,t_struct(Player)23136_storage)",
+            "type": "t_mapping(t_bytes32,t_struct(Player)26089_storage)",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:90"
           },
@@ -263444,7 +263444,7 @@
             "label": "strategies",
             "offset": 0,
             "slot": "206",
-            "type": "t_mapping(t_enum(InstantVRFActionType)63854,t_address)",
+            "type": "t_mapping(t_enum(InstantVRFActionType)65148,t_address)",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:91"
           },
@@ -263452,7 +263452,7 @@
             "label": "vrfRequestInfo",
             "offset": 0,
             "slot": "207",
-            "type": "t_contract(VRFRequestInfo)47240",
+            "type": "t_contract(VRFRequestInfo)50271",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:93"
           },
@@ -263476,7 +263476,7 @@
             "label": "samWitchVRF",
             "offset": 0,
             "slot": "209",
-            "type": "t_contract(ISamWitchVRF)64808",
+            "type": "t_contract(ISamWitchVRF)66227",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:97"
           },
@@ -263484,7 +263484,7 @@
             "label": "petNFT",
             "offset": 0,
             "slot": "210",
-            "type": "t_contract(PetNFT)31719",
+            "type": "t_contract(PetNFT)34716",
             "contract": "InstantVRFActions",
             "src": "contracts\\InstantVRFActions.sol:98"
           }
@@ -263518,48 +263518,48 @@
             "label": "bytes32",
             "numberOfBytes": "32"
           },
-          "t_contract(ISamWitchVRF)64808": {
+          "t_contract(ISamWitchVRF)66227": {
             "label": "contract ISamWitchVRF",
             "numberOfBytes": "20"
           },
-          "t_contract(ItemNFT)26861": {
+          "t_contract(ItemNFT)29848": {
             "label": "contract ItemNFT",
             "numberOfBytes": "20"
           },
-          "t_contract(PetNFT)31719": {
+          "t_contract(PetNFT)34716": {
             "label": "contract PetNFT",
             "numberOfBytes": "20"
           },
-          "t_contract(Players)35639": {
+          "t_contract(Players)38630": {
             "label": "contract Players",
             "numberOfBytes": "20"
           },
-          "t_contract(VRFRequestInfo)47240": {
+          "t_contract(VRFRequestInfo)50271": {
             "label": "contract VRFRequestInfo",
             "numberOfBytes": "20"
           },
-          "t_enum(InstantVRFActionType)63854": {
+          "t_enum(InstantVRFActionType)65148": {
             "label": "enum InstantVRFActionType",
             "members": ["NONE", "GENERIC", "FORGING", "EGG"],
             "numberOfBytes": "1"
           },
-          "t_mapping(t_bytes32,t_struct(Player)23136_storage)": {
+          "t_mapping(t_bytes32,t_struct(Player)26089_storage)": {
             "label": "mapping(bytes32 => struct InstantVRFActions.Player)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_enum(InstantVRFActionType)63854,t_address)": {
+          "t_mapping(t_enum(InstantVRFActionType)65148,t_address)": {
             "label": "mapping(enum InstantVRFActionType => address)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(InstantVRFAction)23131_storage)": {
+          "t_mapping(t_uint256,t_struct(InstantVRFAction)26084_storage)": {
             "label": "mapping(uint256 => struct InstantVRFActions.InstantVRFAction)",
             "numberOfBytes": "32"
           },
-          "t_mapping(t_uint256,t_struct(PlayerActionInfo)23114_storage)": {
+          "t_mapping(t_uint256,t_struct(PlayerActionInfo)26067_storage)": {
             "label": "mapping(uint256 => struct InstantVRFActions.PlayerActionInfo)",
             "numberOfBytes": "32"
           },
-          "t_struct(InstantVRFAction)23131_storage": {
+          "t_struct(InstantVRFAction)26084_storage": {
             "label": "struct InstantVRFActions.InstantVRFAction",
             "members": [
               {
@@ -263613,7 +263613,7 @@
             ],
             "numberOfBytes": "32"
           },
-          "t_struct(Player)23136_storage": {
+          "t_struct(Player)26089_storage": {
             "label": "struct InstantVRFActions.Player",
             "members": [
               {
@@ -263631,7 +263631,7 @@
             ],
             "numberOfBytes": "32"
           },
-          "t_struct(PlayerActionInfo)23114_storage": {
+          "t_struct(PlayerActionInfo)26067_storage": {
             "label": "struct InstantVRFActions.PlayerActionInfo",
             "members": [
               {
@@ -274212,6 +274212,335 @@
           "t_uint32": {
             "label": "uint32",
             "numberOfBytes": "4"
+          },
+          "t_uint8": {
+            "label": "uint8",
+            "numberOfBytes": "1"
+          }
+        }
+      }
+    },
+    "88d78a070b80f529149f0b3d494af890870c625a28e51da935a794d19af28110": {
+      "address": "0xB9529c294C8E9d2c04144e5B5Cce9177dC983F87",
+      "txHash": "0xd4866a5b7c3d5b12e1232f8c58bbb30e9d4ff283500275b0836a69a6f31e6dad",
+      "layout": {
+        "solcVersion": "0.8.20",
+        "storage": [
+          {
+            "label": "_initialized",
+            "offset": 0,
+            "slot": "0",
+            "type": "t_uint8",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:66",
+            "retypedFrom": "bool"
+          },
+          {
+            "label": "_initializing",
+            "offset": 1,
+            "slot": "0",
+            "type": "t_bool",
+            "contract": "Initializable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\Initializable.sol:71"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "1",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ERC1967UpgradeUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\ERC1967\\ERC1967UpgradeUpgradeable.sol:215"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "51",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "UUPSUpgradeable",
+            "src": "contracts\\ozUpgradeable\\proxy\\utils\\UUPSUpgradeable.sol:116"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "101",
+            "type": "t_array(t_uint256)50_storage",
+            "contract": "ContextUpgradeable",
+            "src": "contracts\\ozUpgradeable\\utils\\ContextUpgradeable.sol:35"
+          },
+          {
+            "label": "_owner",
+            "offset": 0,
+            "slot": "151",
+            "type": "t_address",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:22"
+          },
+          {
+            "label": "__gap",
+            "offset": 0,
+            "slot": "152",
+            "type": "t_array(t_uint256)49_storage",
+            "contract": "OwnableUpgradeable",
+            "src": "contracts\\ozUpgradeable\\access\\OwnableUpgradeable.sol:101"
+          },
+          {
+            "label": "itemNFT",
+            "offset": 0,
+            "slot": "201",
+            "type": "t_contract(ItemNFT)15234",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:86"
+          },
+          {
+            "label": "players",
+            "offset": 0,
+            "slot": "202",
+            "type": "t_contract(Players)21654",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:87"
+          },
+          {
+            "label": "playerActionInfos",
+            "offset": 0,
+            "slot": "203",
+            "type": "t_mapping(t_uint256,t_struct(PlayerActionInfo)11448_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:88"
+          },
+          {
+            "label": "actions",
+            "offset": 0,
+            "slot": "204",
+            "type": "t_mapping(t_uint256,t_struct(InstantVRFAction)11465_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:89"
+          },
+          {
+            "label": "requestIdToPlayer",
+            "offset": 0,
+            "slot": "205",
+            "type": "t_mapping(t_bytes32,t_struct(Player)11470_storage)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:90"
+          },
+          {
+            "label": "strategies",
+            "offset": 0,
+            "slot": "206",
+            "type": "t_mapping(t_enum(InstantVRFActionType)36860,t_address)",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:91"
+          },
+          {
+            "label": "vrfRequestInfo",
+            "offset": 0,
+            "slot": "207",
+            "type": "t_contract(VRFRequestInfo)30047",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:93"
+          },
+          {
+            "label": "gasCostPerUnit",
+            "offset": 20,
+            "slot": "207",
+            "type": "t_uint64",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:94"
+          },
+          {
+            "label": "oracle",
+            "offset": 0,
+            "slot": "208",
+            "type": "t_address",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:96"
+          },
+          {
+            "label": "samWitchVRF",
+            "offset": 0,
+            "slot": "209",
+            "type": "t_contract(ISamWitchVRF)37736",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:97"
+          },
+          {
+            "label": "petNFT",
+            "offset": 0,
+            "slot": "210",
+            "type": "t_contract(PetNFT)17740",
+            "contract": "InstantVRFActions",
+            "src": "contracts\\InstantVRFActions.sol:98"
+          }
+        ],
+        "types": {
+          "t_address": {
+            "label": "address",
+            "numberOfBytes": "20"
+          },
+          "t_array(t_uint16)10_storage": {
+            "label": "uint16[10]",
+            "numberOfBytes": "32"
+          },
+          "t_array(t_uint256)49_storage": {
+            "label": "uint256[49]",
+            "numberOfBytes": "1568"
+          },
+          "t_array(t_uint256)50_storage": {
+            "label": "uint256[50]",
+            "numberOfBytes": "1600"
+          },
+          "t_bool": {
+            "label": "bool",
+            "numberOfBytes": "1"
+          },
+          "t_bytes1": {
+            "label": "bytes1",
+            "numberOfBytes": "1"
+          },
+          "t_bytes32": {
+            "label": "bytes32",
+            "numberOfBytes": "32"
+          },
+          "t_contract(ISamWitchVRF)37736": {
+            "label": "contract ISamWitchVRF",
+            "numberOfBytes": "20"
+          },
+          "t_contract(ItemNFT)15234": {
+            "label": "contract ItemNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(PetNFT)17740": {
+            "label": "contract PetNFT",
+            "numberOfBytes": "20"
+          },
+          "t_contract(Players)21654": {
+            "label": "contract Players",
+            "numberOfBytes": "20"
+          },
+          "t_contract(VRFRequestInfo)30047": {
+            "label": "contract VRFRequestInfo",
+            "numberOfBytes": "20"
+          },
+          "t_enum(InstantVRFActionType)36860": {
+            "label": "enum InstantVRFActionType",
+            "members": ["NONE", "GENERIC", "FORGING", "EGG"],
+            "numberOfBytes": "1"
+          },
+          "t_mapping(t_bytes32,t_struct(Player)11470_storage)": {
+            "label": "mapping(bytes32 => struct InstantVRFActions.Player)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_enum(InstantVRFActionType)36860,t_address)": {
+            "label": "mapping(enum InstantVRFActionType => address)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(InstantVRFAction)11465_storage)": {
+            "label": "mapping(uint256 => struct InstantVRFActions.InstantVRFAction)",
+            "numberOfBytes": "32"
+          },
+          "t_mapping(t_uint256,t_struct(PlayerActionInfo)11448_storage)": {
+            "label": "mapping(uint256 => struct InstantVRFActions.PlayerActionInfo)",
+            "numberOfBytes": "32"
+          },
+          "t_struct(InstantVRFAction)11465_storage": {
+            "label": "struct InstantVRFActions.InstantVRFAction",
+            "members": [
+              {
+                "label": "inputTokenId1",
+                "type": "t_uint16",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount1",
+                "type": "t_uint8",
+                "offset": 2,
+                "slot": "0"
+              },
+              {
+                "label": "inputTokenId2",
+                "type": "t_uint16",
+                "offset": 3,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount2",
+                "type": "t_uint8",
+                "offset": 5,
+                "slot": "0"
+              },
+              {
+                "label": "inputTokenId3",
+                "type": "t_uint16",
+                "offset": 6,
+                "slot": "0"
+              },
+              {
+                "label": "inputAmount3",
+                "type": "t_uint24",
+                "offset": 8,
+                "slot": "0"
+              },
+              {
+                "label": "packedData",
+                "type": "t_bytes1",
+                "offset": 11,
+                "slot": "0"
+              },
+              {
+                "label": "strategy",
+                "type": "t_address",
+                "offset": 12,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(Player)11470_storage": {
+            "label": "struct InstantVRFActions.Player",
+            "members": [
+              {
+                "label": "owner",
+                "type": "t_address",
+                "offset": 0,
+                "slot": "0"
+              },
+              {
+                "label": "playerId",
+                "type": "t_uint64",
+                "offset": 20,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_struct(PlayerActionInfo)11448_storage": {
+            "label": "struct InstantVRFActions.PlayerActionInfo",
+            "members": [
+              {
+                "label": "actionIdAmountPairs",
+                "type": "t_array(t_uint16)10_storage",
+                "offset": 0,
+                "slot": "0"
+              }
+            ],
+            "numberOfBytes": "32"
+          },
+          "t_uint16": {
+            "label": "uint16",
+            "numberOfBytes": "2"
+          },
+          "t_uint24": {
+            "label": "uint24",
+            "numberOfBytes": "3"
+          },
+          "t_uint256": {
+            "label": "uint256",
+            "numberOfBytes": "32"
+          },
+          "t_uint64": {
+            "label": "uint64",
+            "numberOfBytes": "8"
           },
           "t_uint8": {
             "label": "uint8",
