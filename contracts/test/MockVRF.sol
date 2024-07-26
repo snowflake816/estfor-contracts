@@ -5,7 +5,7 @@ interface IFulfillRandomWords {
   function fulfillRandomWords(bytes32 requestId, uint[] calldata randomWords) external;
 }
 
-contract MockSWVRFOracleClient {
+contract MockVRF {
   uint counter = 1;
   uint randomWord = 1;
   uint numWords;
