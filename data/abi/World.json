@@ -7,42 +7,6 @@
   {
     "inputs": [
       {
-        "internalType": "uint16",
-        "name": "actionId",
-        "type": "uint16"
-      }
-    ],
-    "name": "ActionAlreadyExists",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "ActionChoiceAlreadyExists",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "ActionChoiceDoesNotExist",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "ActionChoiceIdZeroNotAllowed",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "ActionDoesNotExist",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "ActionIdZeroNotAllowed",
-    "type": "error"
-  },
-  {
-    "inputs": [
-      {
         "internalType": "address",
         "name": "target",
         "type": "address"
@@ -59,11 +23,6 @@
   {
     "inputs": [],
     "name": "CallerNotSamWitchVRF",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "CanOnlyRequestAfter1DayHasPassed",
     "type": "error"
   },
   {
@@ -110,37 +69,12 @@
   },
   {
     "inputs": [],
-    "name": "InvalidReward",
-    "type": "error"
-  },
-  {
-    "inputs": [],
     "name": "LengthMismatch",
     "type": "error"
   },
   {
     "inputs": [],
-    "name": "MinCannotBeGreaterThanMax",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "NoActionChoices",
-    "type": "error"
-  },
-  {
-    "inputs": [],
     "name": "NoValidRandomWord",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "NonCombatWithActionChoicesCannotHaveBothGuaranteedAndRandomRewards",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "NotAFactorOf3600",
     "type": "error"
   },
   {
@@ -172,17 +106,17 @@
   },
   {
     "inputs": [],
+    "name": "RandomWordsAlreadyInitialized",
+    "type": "error"
+  },
+  {
+    "inputs": [],
     "name": "RandomWordsCannotBeUpdatedYet",
     "type": "error"
   },
   {
     "inputs": [],
     "name": "RequestAlreadyFulfilled",
-    "type": "error"
-  },
-  {
-    "inputs": [],
-    "name": "TooManyRewardsInPool",
     "type": "error"
   },
   {
@@ -351,71 +285,6 @@
     "inputs": [
       {
         "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "playerId",
-        "type": "uint256"
-      }
-    ],
-    "name": "getActiveDailyAndWeeklyRewards",
-    "outputs": [
-      {
-        "components": [
-          {
-            "internalType": "uint16",
-            "name": "itemTokenId",
-            "type": "uint16"
-          },
-          {
-            "internalType": "uint24",
-            "name": "amount",
-            "type": "uint24"
-          }
-        ],
-        "internalType": "struct Equipment[8]",
-        "name": "rewards",
-        "type": "tuple[8]"
-      }
-    ],
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "playerId",
-        "type": "uint256"
-      }
-    ],
-    "name": "getDailyReward",
-    "outputs": [
-      {
-        "internalType": "uint256",
-        "name": "itemTokenId",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "amount",
-        "type": "uint256"
-      }
-    ],
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
         "name": "timestamp",
         "type": "uint256"
       }
@@ -488,87 +357,6 @@
     "inputs": [
       {
         "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "playerId",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "day",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "randomWord",
-        "type": "uint256"
-      }
-    ],
-    "name": "getSpecificDailyReward",
-    "outputs": [
-      {
-        "internalType": "uint16",
-        "name": "itemTokenId",
-        "type": "uint16"
-      },
-      {
-        "internalType": "uint24",
-        "name": "amount",
-        "type": "uint24"
-      }
-    ],
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "inputs": [],
-    "name": "getThisWeeksRandomWordSegment",
-    "outputs": [
-      {
-        "internalType": "bytes8",
-        "name": "",
-        "type": "bytes8"
-      }
-    ],
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "internalType": "uint256",
-        "name": "playerId",
-        "type": "uint256"
-      }
-    ],
-    "name": "getWeeklyReward",
-    "outputs": [
-      {
-        "internalType": "uint16",
-        "name": "itemTokenId",
-        "type": "uint16"
-      },
-      {
-        "internalType": "uint24",
-        "name": "amount",
-        "type": "uint24"
-      }
-    ],
-    "stateMutability": "view",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
         "name": "timestamp",
         "type": "uint256"
       }
@@ -593,6 +381,31 @@
       }
     ],
     "name": "initialize",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "contract IOracleCB",
+        "name": "wishingWell",
+        "type": "address"
+      },
+      {
+        "internalType": "contract IOracleCB",
+        "name": "dailyRewardsScheduler",
+        "type": "address"
+      }
+    ],
+    "name": "initializeAddresses",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "initializeRandomWords",
     "outputs": [],
     "stateMutability": "nonpayable",
     "type": "function"
@@ -698,84 +511,11 @@
     "inputs": [
       {
         "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "components": [
-          {
-            "internalType": "uint16",
-            "name": "itemTokenId",
-            "type": "uint16"
-          },
-          {
-            "internalType": "uint24",
-            "name": "amount",
-            "type": "uint24"
-          }
-        ],
-        "internalType": "struct Equipment[]",
-        "name": "dailyRewards",
-        "type": "tuple[]"
-      }
-    ],
-    "name": "setDailyRewardPool",
-    "outputs": [],
-    "stateMutability": "nonpayable",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
         "name": "gasLimit",
         "type": "uint256"
       }
     ],
     "name": "setExpectedGasLimitFulfill",
-    "outputs": [],
-    "stateMutability": "nonpayable",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "uint256",
-        "name": "tier",
-        "type": "uint256"
-      },
-      {
-        "components": [
-          {
-            "internalType": "uint16",
-            "name": "itemTokenId",
-            "type": "uint16"
-          },
-          {
-            "internalType": "uint24",
-            "name": "amount",
-            "type": "uint24"
-          }
-        ],
-        "internalType": "struct Equipment[]",
-        "name": "weeklyRewards",
-        "type": "tuple[]"
-      }
-    ],
-    "name": "setWeeklyRewardPool",
-    "outputs": [],
-    "stateMutability": "nonpayable",
-    "type": "function"
-  },
-  {
-    "inputs": [
-      {
-        "internalType": "contract IOracleRewardCB",
-        "name": "iOracleRewardCB",
-        "type": "address"
-      }
-    ],
-    "name": "setWishingWell",
     "outputs": [],
     "stateMutability": "nonpayable",
     "type": "function"
